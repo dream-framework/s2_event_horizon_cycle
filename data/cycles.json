@@ -1,5 +1,3270 @@
 [
   {
+    "cycle_id": "7a2789aaf04f84dd27",
+    "topic": "ai",
+    "topic_label": "AI / Tech",
+    "started_at": "2026-12-10T20:23:42.882642+00:00",
+    "peaked_at": "2026-12-10T20:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 1026,
+    "phase": "Cooling",
+    "verdict": "S2 likely",
+    "residual_dust": 0.24855699110747217,
+    "circadian_bias": 0.058367,
+    "peak_bin_index": 6,
+    "tail_bins": 50,
+    "fit": {
+      "tau_hours": 48,
+      "beta": 0.1,
+      "half_life_hours": 1.228841437899029,
+      "log_r2": -0.11031257582001253,
+      "delta_aic_vs_exp": 48.3872459918185,
+      "coherence_left_hours": 0.0,
+      "residual_dust": 0.24855699110747217,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.595886,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.405467,
+        "observed_corrected": 0.405467,
+        "observed_raw": 0.369565,
+        "circadian_factor": 0.54259,
+        "fit": 0.468669,
+        "residual": -0.063202
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.166048,
+        "observed_corrected": 0.166048,
+        "observed_raw": 0.152174,
+        "circadian_factor": 0.545643,
+        "fit": 0.443857,
+        "residual": -0.277809
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.064136,
+        "observed_corrected": 0.064136,
+        "observed_raw": 0.065217,
+        "circadian_factor": 0.606256,
+        "fit": 0.429187,
+        "residual": -0.36505
+      },
+      {
+        "x_hours": 12.0,
+        "observed": 0.216835,
+        "observed_corrected": 0.216835,
+        "observed_raw": 0.26087,
+        "circadian_factor": 0.716401,
+        "fit": 0.418721,
+        "residual": -0.201886
+      },
+      {
+        "x_hours": 15.0,
+        "observed": 0.322712,
+        "observed_corrected": 0.322712,
+        "observed_raw": 0.413043,
+        "circadian_factor": 0.761897,
+        "fit": 0.410576,
+        "residual": -0.087864
+      },
+      {
+        "x_hours": 18.0,
+        "observed": 0.42278,
+        "observed_corrected": 0.42278,
+        "observed_raw": 0.543478,
+        "circadian_factor": 0.765263,
+        "fit": 0.403906,
+        "residual": 0.018875
+      },
+      {
+        "x_hours": 21.0,
+        "observed": 0.836294,
+        "observed_corrected": 0.836294,
+        "observed_raw": 0.978261,
+        "circadian_factor": 0.697349,
+        "fit": 0.398257,
+        "residual": 0.438036
+      },
+      {
+        "x_hours": 24.0,
+        "observed": 0.497089,
+        "observed_corrected": 0.497089,
+        "observed_raw": 0.5,
+        "circadian_factor": 0.599432,
+        "fit": 0.393359,
+        "residual": 0.10373
+      },
+      {
+        "x_hours": 27.0,
+        "observed": 0.295312,
+        "observed_corrected": 0.295312,
+        "observed_raw": 0.23913,
+        "circadian_factor": 0.483949,
+        "fit": 0.389034,
+        "residual": -0.093722
+      },
+      {
+        "x_hours": 30.0,
+        "observed": 0.08092,
+        "observed_corrected": 0.08092,
+        "observed_raw": 0.065217,
+        "circadian_factor": 0.480105,
+        "fit": 0.385164,
+        "residual": -0.304243
+      },
+      {
+        "x_hours": 33.0,
+        "observed": 0.223551,
+        "observed_corrected": 0.223551,
+        "observed_raw": 0.195652,
+        "circadian_factor": 0.521506,
+        "fit": 0.38166,
+        "residual": -0.158109
+      },
+      {
+        "x_hours": 36.0,
+        "observed": 0.321034,
+        "observed_corrected": 0.321034,
+        "observed_raw": 0.326087,
+        "circadian_factor": 0.604807,
+        "fit": 0.378461,
+        "residual": -0.057427
+      },
+      {
+        "x_hours": 39.0,
+        "observed": 0.253515,
+        "observed_corrected": 0.253515,
+        "observed_raw": 0.282609,
+        "circadian_factor": 0.663515,
+        "fit": 0.375518,
+        "residual": -0.122003
+      },
+      {
+        "x_hours": 42.0,
+        "observed": 0.135717,
+        "observed_corrected": 0.135717,
+        "observed_raw": 0.152174,
+        "circadian_factor": 0.667318,
+        "fit": 0.372792,
+        "residual": -0.237074
+      },
+      {
+        "x_hours": 45.0,
+        "observed": 0.28404,
+        "observed_corrected": 0.28404,
+        "observed_raw": 0.282609,
+        "circadian_factor": 0.593252,
+        "fit": 0.370254,
+        "residual": -0.086214
+      },
+      {
+        "x_hours": 48.0,
+        "observed": 0.401402,
+        "observed_corrected": 0.401402,
+        "observed_raw": 0.347826,
+        "circadian_factor": 0.516451,
+        "fit": 0.367879,
+        "residual": 0.033523
+      },
+      {
+        "x_hours": 51.0,
+        "observed": 0.138092,
+        "observed_corrected": 0.138092,
+        "observed_raw": 0.108696,
+        "circadian_factor": 0.468476,
+        "fit": 0.365649,
+        "residual": -0.227557
+      },
+      {
+        "x_hours": 54.0,
+        "observed": 0.082743,
+        "observed_corrected": 0.082743,
+        "observed_raw": 0.065217,
+        "circadian_factor": 0.469149,
+        "fit": 0.363547,
+        "residual": -0.280803
+      },
+      {
+        "x_hours": 57.0,
+        "observed": 0.097991,
+        "observed_corrected": 0.097991,
+        "observed_raw": 0.086957,
+        "circadian_factor": 0.528446,
+        "fit": 0.361558,
+        "residual": -0.263567
+      },
+      {
+        "x_hours": 60.0,
+        "observed": 0.105409,
+        "observed_corrected": 0.105409,
+        "observed_raw": 0.108696,
+        "circadian_factor": 0.613803,
+        "fit": 0.359671,
+        "residual": -0.254262
+      },
+      {
+        "x_hours": 63.0,
+        "observed": 0.333695,
+        "observed_corrected": 0.333695,
+        "observed_raw": 0.369565,
+        "circadian_factor": 0.659266,
+        "fit": 0.357877,
+        "residual": -0.024182
+      },
+      {
+        "x_hours": 66.0,
+        "observed": 0.453331,
+        "observed_corrected": 0.453331,
+        "observed_raw": 0.5,
+        "circadian_factor": 0.656594,
+        "fit": 0.356166,
+        "residual": 0.097165
+      },
+      {
+        "x_hours": 69.0,
+        "observed": 0.220289,
+        "observed_corrected": 0.220289,
+        "observed_raw": 0.217391,
+        "circadian_factor": 0.588407,
+        "fit": 0.354532,
+        "residual": -0.134243
+      },
+      {
+        "x_hours": 72.0,
+        "observed": 0.153382,
+        "observed_corrected": 0.153382,
+        "observed_raw": 0.130435,
+        "circadian_factor": 0.506387,
+        "fit": 0.352967,
+        "residual": -0.199585
+      },
+      {
+        "x_hours": 75.0,
+        "observed": 0.295674,
+        "observed_corrected": 0.295674,
+        "observed_raw": 0.26087,
+        "circadian_factor": 0.526635,
+        "fit": 0.351467,
+        "residual": -0.055793
+      },
+      {
+        "x_hours": 78.0,
+        "observed": 0.514271,
+        "observed_corrected": 0.514271,
+        "observed_raw": 0.478261,
+        "circadian_factor": 0.553726,
+        "fit": 0.350026,
+        "residual": 0.164246
+      },
+      {
+        "x_hours": 81.0,
+        "observed": 0.257628,
+        "observed_corrected": 0.257628,
+        "observed_raw": 0.26087,
+        "circadian_factor": 0.603264,
+        "fit": 0.348639,
+        "residual": -0.091011
+      },
+      {
+        "x_hours": 84.0,
+        "observed": 0.14695,
+        "observed_corrected": 0.14695,
+        "observed_raw": 0.173913,
+        "circadian_factor": 0.705163,
+        "fit": 0.347303,
+        "residual": -0.200353
+      },
+      {
+        "x_hours": 87.0,
+        "observed": 0.286859,
+        "observed_corrected": 0.286859,
+        "observed_raw": 0.369565,
+        "circadian_factor": 0.766925,
+        "fit": 0.346014,
+        "residual": -0.059156
+      },
+      {
+        "x_hours": 90.0,
+        "observed": 0.252036,
+        "observed_corrected": 0.252036,
+        "observed_raw": 0.326087,
+        "circadian_factor": 0.770134,
+        "fit": 0.34477,
+        "residual": -0.092734
+      },
+      {
+        "x_hours": 93.0,
+        "observed": 0.562946,
+        "observed_corrected": 0.562946,
+        "observed_raw": 0.652174,
+        "circadian_factor": 0.690715,
+        "fit": 0.343566,
+        "residual": 0.21938
+      },
+      {
+        "x_hours": 96.0,
+        "observed": 0.412273,
+        "observed_corrected": 0.412273,
+        "observed_raw": 0.413043,
+        "circadian_factor": 0.597037,
+        "fit": 0.342401,
+        "residual": 0.069872
+      },
+      {
+        "x_hours": 99.0,
+        "observed": 0.475096,
+        "observed_corrected": 0.475096,
+        "observed_raw": 0.434783,
+        "circadian_factor": 0.544718,
+        "fit": 0.341272,
+        "residual": 0.133824
+      },
+      {
+        "x_hours": 102.0,
+        "observed": 0.382871,
+        "observed_corrected": 0.382871,
+        "observed_raw": 0.347826,
+        "circadian_factor": 0.540805,
+        "fit": 0.340176,
+        "residual": 0.042694
+      },
+      {
+        "x_hours": 105.0,
+        "observed": 0.105479,
+        "observed_corrected": 0.105479,
+        "observed_raw": 0.108696,
+        "circadian_factor": 0.614181,
+        "fit": 0.339113,
+        "residual": -0.233635
+      },
+      {
+        "x_hours": 108.0,
+        "observed": 0.182904,
+        "observed_corrected": 0.182904,
+        "observed_raw": 0.217391,
+        "circadian_factor": 0.708592,
+        "fit": 0.33808,
+        "residual": -0.155176
+      },
+      {
+        "x_hours": 111.0,
+        "observed": 0.318858,
+        "observed_corrected": 0.318858,
+        "observed_raw": 0.413043,
+        "circadian_factor": 0.771032,
+        "fit": 0.337076,
+        "residual": -0.018218
+      },
+      {
+        "x_hours": 114.0,
+        "observed": 0.287311,
+        "observed_corrected": 0.287311,
+        "observed_raw": 0.369565,
+        "circadian_factor": 0.765695,
+        "fit": 0.336098,
+        "residual": -0.048787
+      },
+      {
+        "x_hours": 117.0,
+        "observed": 0.548178,
+        "observed_corrected": 0.548178,
+        "observed_raw": 0.630435,
+        "circadian_factor": 0.685566,
+        "fit": 0.335147,
+        "residual": 0.213032
+      },
+      {
+        "x_hours": 120.0,
+        "observed": 0.827562,
+        "observed_corrected": 0.827562,
+        "observed_raw": 0.826087,
+        "circadian_factor": 0.594944,
+        "fit": 0.334219,
+        "residual": 0.493342
+      },
+      {
+        "x_hours": 123.0,
+        "observed": 0.401433,
+        "observed_corrected": 0.401433,
+        "observed_raw": 0.369565,
+        "circadian_factor": 0.548021,
+        "fit": 0.333315,
+        "residual": 0.068118
+      },
+      {
+        "x_hours": 126.0,
+        "observed": 0.445103,
+        "observed_corrected": 0.445103,
+        "observed_raw": 0.413043,
+        "circadian_factor": 0.552602,
+        "fit": 0.332432,
+        "residual": 0.11267
+      },
+      {
+        "x_hours": 129.0,
+        "observed": 0.356557,
+        "observed_corrected": 0.356557,
+        "observed_raw": 0.369565,
+        "circadian_factor": 0.61758,
+        "fit": 0.331571,
+        "residual": 0.024986
+      },
+      {
+        "x_hours": 132.0,
+        "observed": 0.71773,
+        "observed_corrected": 0.71773,
+        "observed_raw": 0.847826,
+        "circadian_factor": 0.703593,
+        "fit": 0.33073,
+        "residual": 0.387
+      },
+      {
+        "x_hours": 135.0,
+        "observed": 0.470773,
+        "observed_corrected": 0.470773,
+        "observed_raw": 0.608696,
+        "circadian_factor": 0.769616,
+        "fit": 0.329907,
+        "residual": 0.140866
+      },
+      {
+        "x_hours": 138.0,
+        "observed": 0.65774,
+        "observed_corrected": 0.65774,
+        "observed_raw": 0.847826,
+        "circadian_factor": 0.767297,
+        "fit": 0.329103,
+        "residual": 0.328637
+      },
+      {
+        "x_hours": 141.0,
+        "observed": 0.845077,
+        "observed_corrected": 0.845077,
+        "observed_raw": 0.978261,
+        "circadian_factor": 0.689912,
+        "fit": 0.328317,
+        "residual": 0.51676
+      },
+      {
+        "x_hours": 144.0,
+        "observed": 0.985611,
+        "observed_corrected": 0.985611,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.604477,
+        "fit": 0.327547,
+        "residual": 0.658064
+      },
+      {
+        "x_hours": 147.0,
+        "observed": 0.450695,
+        "observed_corrected": 0.450695,
+        "observed_raw": 0.413043,
+        "circadian_factor": 0.545555,
+        "fit": 0.326793,
+        "residual": 0.123902
+      }
+    ],
+    "sticky_stories": [
+      {
+        "id": "3802f7a514d8fe9633",
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published_at": "2026-12-17T02:23:09+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 149.991,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "6ff97f2645919620f3",
+        "title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T01:46:02+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 149.372,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "d73656bda0f38f337d",
+        "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkliakJJWFZXWFlBeFhRUkt5U0ZsSjlVVmRmeEw1QzZVdlBhWW43OHMyamdWNFdQNkxhcnJwMXNnVjFmYkZWMC14Q0VpV2pzb18yTTEycW13aXYtb1ZIQVFDWW1yWk9zMmI4RzFDZE5oMXc2eG9Zc085S1d3dHFnVXNLOTZYVDlXNEQ2Z2pIYU5rMFB5S2VlcUI2TkhubGJjdjhWSUI0YWRPUlMwVXBmRlB1Yw?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T01:37:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 149.221,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "e2367bb34811fd9804",
+        "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T01:31:18+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 149.126,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "2e043e297e9ba9d5bd",
+        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+        "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-17T01:22:57+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 148.987,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "66ba42a4c9feaa671a",
+        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T01:22:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 148.971,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "9aef8c22ef5797738f",
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published_at": "2026-12-17T01:19:32+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 148.93,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "e17280c7e104f04696",
+        "title": "IU plans faculty discussions, curriculum changes with $25 million AI grant - Indiana Daily Student",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXFIa3JfN2xuUUhzM0NIZHl2Zk5xLXEyUDd3ZElIQmxwLUhEOUVUWXhhNjY0NTNsNEtPWV9LV2FNOVlqZWcxYm5ESVhkc3JoajlQQUoxMnJJcHRDRUxFUGlITl84QnVidWFFdkFteHpjTkdLQWRzYm1YLU5ySjRqQkF4TlpEeGE1SktjMHZQTktubzhLTTdLbklQRTVrLVc3LVE?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T01:14:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 148.838,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "d792bd7f9fe09ca9a0",
+        "title": "16 Top Artificial Intelligence Companies in Chicago - Built In Chicago",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zY1RZSjBXdUZuWUJsbEhrdTBDbjU5S19wVkFTM1RvNkQ0MDdtMXczUV9zQUJhRUMzZl9GV1JiRnpHLW5oRWZzc21FTHA0UW1Tb2Z5UDZmd1hHVzRjOEZvLVFHTnVzb0xEaGdBQg?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T00:32:38+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 148.149,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "b7b8d849dcbd33c254",
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published_at": "2026-12-17T00:18:13+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.908,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "659819333a07c26f32",
+        "title": "Artificial intelligence takes center stage at G20 Summit - NBC 6 South Florida",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0NsSGhkSDBHa3oxSjhaV1p5eEk3Q28yRmNUQkxmUEdtT1VJVE9kYlBJVTA0NzVGa3NuZThtQm4xUWpVVTltSFYyUzRHeTBsVWZfdnh4YzBaTEFnbmJjdW5pU0U1T2xtRlI4dC1VV3IzNS1udkROMDVET2dZVENPYjJ0bDFWZFVWeXROYjlORG9ZeURlYVFybXA5dXMyWmRlMUpGQ2tadU9TVVXSAbMBQVVfeXFMTkd2S3lXUHlYMFdReUpaNlYzQy1jbDdxeGVmTmFIX01rRmt2ZUJqcGtJR0FxanJ2S0NhRy1BTzNUOUhEMFpGVjNncjFXVi1LSE4zUTNTeFp6ekpVWjQ5WTBlUTluQ1FPeWQ5d3NLZHBlbDJZOGM2ZDNjVVFWZkNsZGw5c2NwTnlrQkhyalUxdF9iZGt4V0JqSkV2NWc1dEctaEF6cEZSaXhOM3hDVkFUZnZTWGs?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T00:11:37+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.798,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "a69d8b606cd12607b4",
+        "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUhOdEVuc1BmNWp2QUtPNFJOWFkwWjNXQTB3Z3lMUFBnVElxYkpBOG12YkdHZEJHWWRKbGV1TG5OYWItYmFhVEFncGZ4TER5dlEzeGdfRGZ2S2VRQUNHVlRNTW41MjFsZEVFNVl0T3F6QnJfMXZXeFNTSGc1NzNCOU9Sc3poazJWT20zTGs2akpiRlhFeXVnRmtlRjA1MUpGQ056cUJ0WF9GcVhWM2tPaXNvUmN0Zw?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T00:07:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.721,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "1792f51e286f8b5d50",
+        "title": "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpUZnVEdk1DcmxobGlkVVRSMXBCZWpvMUdaeWtRYWZrbEdZTUs4R243TE1la0RWbWxITDJTemJnYWxnZXNrQVM4RFpyTFlMRnVFOW01QmpvVVA4cXNRTUNJcG8yZDNyRFJ3MXlGY09DcVRWUllzeEFTSHJwTjFlS3FjMHpqcjJXZGtXdnVhZVhCRk1uUjJWQ0gwVWhqR29Sd0NvWTZaVHpGLWYzMVJF?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T00:01:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.621,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "d4c5bf1261942e80a8",
+        "title": "Watch Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYTN5Tks4dS1NUzM3ai1rOU8yZ1VJUWZ0dDRxTEZKY0p1dGs5MmRLelJrSFVQZV9tbDJvRXc3Rk1abGh0X1J4STl0MEZJWXhsNWFIZF8xa29oaTJvLVpyT2FXVS14aTFHcGhveVZCVmkyM0tDcDJXMFVGX3dvMWc4Zw?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-16T23:57:58+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.571,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "f7f3a27c39e0bfa0e6",
+        "title": "Mancos School District creating artificial intelligence guidelines with help from AI action team - The Journal",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUGxfcmxkZlRHUzlHTnplWFJRWkI4SHNuNkRFcXBQT0JEUmNWdmJlbkNnLWkzRmFGcnk3djNNZWM4Tlk4bE00WlJHR0xZS05aaS05Mmx3alZpWG9LZGkzMmg5S2tTemlGZUJ6Y0ZwUEc3QXlMYUJGbHBMNXNpZE9Uc2xvM3V4TFhCckZQVTJjY1RhdHZtWC1CUzNrU2xZdF83Z3lqOXppMVNJTkRMQzBUZ2FLMGhoT2xBYXFlbzRQN1JqV1hkOU55X21ZcGlVd3FwYjFVYWZB?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-16T23:50:17+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.443,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "ac4b2f89a44448a27e",
+        "title": "Trump signals openness to AI cooperation with China after dinner with Xi - PBS",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0lOaXM1WHhYalJ2bFVoUFctS3RIX1VZUEx0RmxmbXJSbDJfWHlhb0VlNkhIUGJrbG1TY0ZtUHd4V1dQMWRRd0ZXX3BYWUdEcDI2c001NkktR2cxd0M0U1ZZSkxoQmpzTGN5QUs3Z2N5NDZTc3BpUjhlbkNPOUJQQVp3Z00yNVk1V2MxSjJmbzBEUlNjcTVFaC1wc3MtVDVKckZ0d2xlMXVBdw?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-16T23:45:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.355,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "42e03dae99b4e54559",
+        "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B - SiliconANGLE",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-16T23:42:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.305,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "7531e734a39b8ede78",
+        "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher? - Notre Dame de Namur University",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-16T23:36:50+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.219,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "cd30cf865ca1f5766b",
+        "title": "Artificial intelligence companies facing federal lawsuit over concerns over the the technology's potential risks - KTVB",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNmZTczh2RmZHODNOckhNWFFfVnpELUlXM29xX3BqZkpIYzRVX09MemRVNl92UWJscjU5dkhIdXkxRFdudFdfTlZYVzgxMGNSNXhzdHA4cjhTcEV1aEU2S0FGcnQ3SnpYX3VseFdNSF9CQmExNW5pdW5LRGFKT3JNSnVLUkdlU0dnZ0VPaFhmbnZWajJ1dlpPU0RzMWZmX1g1RWtfVEItWHF4ZTRBZXRfemlDWXU5eTY1b0tOeWlFMFdad24yX0V6Ukt2eWJoc1o4Qmo3T0lqN0lSNXlxMVZlWmozWHhoYzJMOHJjdWFfMUNBUGhPOUhETFhxOE5GZjVDR1lKcC1tR0t2azRLSXdDRjhrX1QyWW13Q3lSLURB?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-16T23:26:00+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 147.038,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "1d457c7dfd8734e7de",
+        "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+        "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-16T23:11:24+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 146.795,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "3e1fced98b62b11a07",
+        "title": "Lutnick takes defiant tone as he prepares to face Senate",
+        "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
+        "source": "The Hill",
+        "published_at": "2026-12-16T23:05:55+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 146.703,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "ecf759ecc9f3136d89",
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "url": "https://wisdomtable.ai/",
+        "source": "Hacker News Front Page",
+        "published_at": "2026-12-16T23:02:25+00:00",
+        "stickiness_score": 45,
+        "residual_contribution": 0.123902,
+        "expected_s2": 0.326793,
+        "observed_corrected": 0.450695,
+        "age_after_peak_hours": 146.645,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      }
+    ],
+    "max_stickiness": 45
+  },
+  {
+    "cycle_id": "c3f04feeb4ca5cbad3",
+    "topic": "geopolitics",
+    "topic_label": "Geopolitics",
+    "started_at": "2026-12-11T17:23:42.882642+00:00",
+    "peaked_at": "2026-12-11T17:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 850,
+    "phase": "Active plateau",
+    "verdict": "S2 likely",
+    "residual_dust": 0.2940114040028503,
+    "circadian_bias": 0.055008,
+    "peak_bin_index": 13,
+    "tail_bins": 43,
+    "fit": {
+      "tau_hours": 36,
+      "beta": 0.1,
+      "half_life_hours": 0.9216310784242718,
+      "log_r2": -0.10034235140234204,
+      "delta_aic_vs_exp": 40.58535442665037,
+      "coherence_left_hours": 0.0,
+      "residual_dust": 0.2940114040028503,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.688199,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.30885,
+        "observed_corrected": 0.30885,
+        "observed_raw": 0.266667,
+        "circadian_factor": 0.594103,
+        "fit": 0.458416,
+        "residual": -0.149567
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.257454,
+        "observed_corrected": 0.257454,
+        "observed_raw": 0.177778,
+        "circadian_factor": 0.475996,
+        "fit": 0.433459,
+        "residual": -0.176004
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.193453,
+        "observed_corrected": 0.193453,
+        "observed_raw": 0.133333,
+        "circadian_factor": 0.473653,
+        "fit": 0.418721,
+        "residual": -0.225268
+      },
+      {
+        "x_hours": 12.0,
+        "observed": 0.201024,
+        "observed_corrected": 0.201024,
+        "observed_raw": 0.155556,
+        "circadian_factor": 0.531995,
+        "fit": 0.408216,
+        "residual": -0.207193
+      },
+      {
+        "x_hours": 15.0,
+        "observed": 0.283007,
+        "observed_corrected": 0.283007,
+        "observed_raw": 0.244444,
+        "circadian_factor": 0.593792,
+        "fit": 0.400046,
+        "residual": -0.117039
+      },
+      {
+        "x_hours": 18.0,
+        "observed": 0.162816,
+        "observed_corrected": 0.162816,
+        "observed_raw": 0.155556,
+        "circadian_factor": 0.656451,
+        "fit": 0.393359,
+        "residual": -0.230543
+      },
+      {
+        "x_hours": 21.0,
+        "observed": 0.231017,
+        "observed_corrected": 0.231017,
+        "observed_raw": 0.222222,
+        "circadian_factor": 0.661032,
+        "fit": 0.387699,
+        "residual": -0.156682
+      },
+      {
+        "x_hours": 24.0,
+        "observed": 0.208813,
+        "observed_corrected": 0.208813,
+        "observed_raw": 0.177778,
+        "circadian_factor": 0.586159,
+        "fit": 0.382792,
+        "residual": -0.173978
+      },
+      {
+        "x_hours": 27.0,
+        "observed": 0.293534,
+        "observed_corrected": 0.293534,
+        "observed_raw": 0.222222,
+        "circadian_factor": 0.520395,
+        "fit": 0.378461,
+        "residual": -0.084928
+      },
+      {
+        "x_hours": 30.0,
+        "observed": 0.096868,
+        "observed_corrected": 0.096868,
+        "observed_raw": 0.066667,
+        "circadian_factor": 0.472794,
+        "fit": 0.374586,
+        "residual": -0.277718
+      },
+      {
+        "x_hours": 33.0,
+        "observed": 0.032168,
+        "observed_corrected": 0.032168,
+        "observed_raw": 0.022222,
+        "circadian_factor": 0.474581,
+        "fit": 0.37108,
+        "residual": -0.338913
+      },
+      {
+        "x_hours": 36.0,
+        "observed": 0.235769,
+        "observed_corrected": 0.235769,
+        "observed_raw": 0.177778,
+        "circadian_factor": 0.5185,
+        "fit": 0.367879,
+        "residual": -0.132111
+      },
+      {
+        "x_hours": 39.0,
+        "observed": 0.177367,
+        "observed_corrected": 0.177367,
+        "observed_raw": 0.155556,
+        "circadian_factor": 0.603517,
+        "fit": 0.364935,
+        "residual": -0.187568
+      },
+      {
+        "x_hours": 42.0,
+        "observed": 0.232398,
+        "observed_corrected": 0.232398,
+        "observed_raw": 0.222222,
+        "circadian_factor": 0.657038,
+        "fit": 0.362209,
+        "residual": -0.129811
+      },
+      {
+        "x_hours": 45.0,
+        "observed": 0.485013,
+        "observed_corrected": 0.485013,
+        "observed_raw": 0.466667,
+        "circadian_factor": 0.661106,
+        "fit": 0.359671,
+        "residual": 0.125342
+      },
+      {
+        "x_hours": 48.0,
+        "observed": 0.263529,
+        "observed_corrected": 0.263529,
+        "observed_raw": 0.222222,
+        "circadian_factor": 0.579715,
+        "fit": 0.357298,
+        "residual": -0.093768
+      },
+      {
+        "x_hours": 51.0,
+        "observed": 0.290723,
+        "observed_corrected": 0.290723,
+        "observed_raw": 0.222222,
+        "circadian_factor": 0.525761,
+        "fit": 0.355069,
+        "residual": -0.064346
+      },
+      {
+        "x_hours": 54.0,
+        "observed": 0.338312,
+        "observed_corrected": 0.338312,
+        "observed_raw": 0.266667,
+        "circadian_factor": 0.542289,
+        "fit": 0.352967,
+        "residual": -0.014655
+      },
+      {
+        "x_hours": 57.0,
+        "observed": 0.411448,
+        "observed_corrected": 0.411448,
+        "observed_raw": 0.333333,
+        "circadian_factor": 0.556771,
+        "fit": 0.35098,
+        "residual": 0.060468
+      },
+      {
+        "x_hours": 60.0,
+        "observed": 0.705724,
+        "observed_corrected": 0.705724,
+        "observed_raw": 0.622222,
+        "circadian_factor": 0.606089,
+        "fit": 0.349095,
+        "residual": 0.356628
+      },
+      {
+        "x_hours": 63.0,
+        "observed": 0.110087,
+        "observed_corrected": 0.110087,
+        "observed_raw": 0.111111,
+        "circadian_factor": 0.694067,
+        "fit": 0.347303,
+        "residual": -0.237216
+      },
+      {
+        "x_hours": 66.0,
+        "observed": 0.23776,
+        "observed_corrected": 0.23776,
+        "observed_raw": 0.266667,
+        "circadian_factor": 0.770691,
+        "fit": 0.345595,
+        "residual": -0.107835
+      },
+      {
+        "x_hours": 69.0,
+        "observed": 0.25826,
+        "observed_corrected": 0.25826,
+        "observed_raw": 0.288889,
+        "circadian_factor": 0.768594,
+        "fit": 0.343963,
+        "residual": -0.085703
+      },
+      {
+        "x_hours": 72.0,
+        "observed": 0.516127,
+        "observed_corrected": 0.516127,
+        "observed_raw": 0.511111,
+        "circadian_factor": 0.681533,
+        "fit": 0.342401,
+        "residual": 0.173726
+      },
+      {
+        "x_hours": 75.0,
+        "observed": 0.563099,
+        "observed_corrected": 0.563099,
+        "observed_raw": 0.488889,
+        "circadian_factor": 0.596893,
+        "fit": 0.340903,
+        "residual": 0.222196
+      },
+      {
+        "x_hours": 78.0,
+        "observed": 0.445673,
+        "observed_corrected": 0.445673,
+        "observed_raw": 0.355556,
+        "circadian_factor": 0.54823,
+        "fit": 0.339464,
+        "residual": 0.106209
+      },
+      {
+        "x_hours": 81.0,
+        "observed": 0.222221,
+        "observed_corrected": 0.222221,
+        "observed_raw": 0.177778,
+        "circadian_factor": 0.549786,
+        "fit": 0.33808,
+        "residual": -0.11586
+      },
+      {
+        "x_hours": 84.0,
+        "observed": 0.074944,
+        "observed_corrected": 0.074944,
+        "observed_raw": 0.066667,
+        "circadian_factor": 0.61181,
+        "fit": 0.336747,
+        "residual": -0.261803
+      },
+      {
+        "x_hours": 87.0,
+        "observed": 0.12961,
+        "observed_corrected": 0.12961,
+        "observed_raw": 0.133333,
+        "circadian_factor": 0.706963,
+        "fit": 0.335461,
+        "residual": -0.205852
+      },
+      {
+        "x_hours": 90.0,
+        "observed": 0.020263,
+        "observed_corrected": 0.020263,
+        "observed_raw": 0.022222,
+        "circadian_factor": 0.753419,
+        "fit": 0.334219,
+        "residual": -0.313957
+      },
+      {
+        "x_hours": 93.0,
+        "observed": 0.179909,
+        "observed_corrected": 0.179909,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.76383,
+        "fit": 0.333018,
+        "residual": -0.15311
+      },
+      {
+        "x_hours": 96.0,
+        "observed": 0.485018,
+        "observed_corrected": 0.485018,
+        "observed_raw": 0.488889,
+        "circadian_factor": 0.693992,
+        "fit": 0.331856,
+        "residual": 0.153162
+      },
+      {
+        "x_hours": 99.0,
+        "observed": 0.877679,
+        "observed_corrected": 0.877679,
+        "observed_raw": 0.755556,
+        "circadian_factor": 0.592122,
+        "fit": 0.33073,
+        "residual": 0.546949
+      },
+      {
+        "x_hours": 102.0,
+        "observed": 0.94974,
+        "observed_corrected": 0.94974,
+        "observed_raw": 0.755556,
+        "circadian_factor": 0.546638,
+        "fit": 0.329637,
+        "residual": 0.620103
+      },
+      {
+        "x_hours": 105.0,
+        "observed": 0.252705,
+        "observed_corrected": 0.252705,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.543835,
+        "fit": 0.328577,
+        "residual": -0.075872
+      },
+      {
+        "x_hours": 108.0,
+        "observed": 0.399044,
+        "observed_corrected": 0.399044,
+        "observed_raw": 0.355556,
+        "circadian_factor": 0.612547,
+        "fit": 0.327547,
+        "residual": 0.071497
+      },
+      {
+        "x_hours": 111.0,
+        "observed": 0.784222,
+        "observed_corrected": 0.784222,
+        "observed_raw": 0.8,
+        "circadian_factor": 0.701472,
+        "fit": 0.326546,
+        "residual": 0.457676
+      },
+      {
+        "x_hours": 114.0,
+        "observed": 0.461965,
+        "observed_corrected": 0.461965,
+        "observed_raw": 0.511111,
+        "circadian_factor": 0.760274,
+        "fit": 0.325571,
+        "residual": 0.136394
+      },
+      {
+        "x_hours": 117.0,
+        "observed": 0.359379,
+        "observed_corrected": 0.359379,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.764778,
+        "fit": 0.324622,
+        "residual": 0.034757
+      },
+      {
+        "x_hours": 120.0,
+        "observed": 0.71648,
+        "observed_corrected": 0.71648,
+        "observed_raw": 0.711111,
+        "circadian_factor": 0.683104,
+        "fit": 0.323698,
+        "residual": 0.392782
+      },
+      {
+        "x_hours": 123.0,
+        "observed": 0.838178,
+        "observed_corrected": 0.838178,
+        "observed_raw": 0.733333,
+        "circadian_factor": 0.601778,
+        "fit": 0.322796,
+        "residual": 0.515382
+      },
+      {
+        "x_hours": 126.0,
+        "observed": 0.671386,
+        "observed_corrected": 0.671386,
+        "observed_raw": 0.533333,
+        "circadian_factor": 0.545864,
+        "fit": 0.321917,
+        "residual": 0.349469
+      }
+    ],
+    "sticky_stories": [
+      {
+        "id": "7d3bb4dfb9744b06c1",
+        "title": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T02:16:54+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 128.886,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "e624087cf320860e42",
+        "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+        "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-17T02:09:37+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 128.765,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "3c6690adb223358c98",
+        "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+        "source": "The Guardian World",
+        "published_at": "2026-12-17T02:05:08+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 128.69,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "a309de059a9d6ad5d7",
+        "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+        "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+        "source": "The Hill",
+        "published_at": "2026-12-17T01:57:39+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 128.566,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "3dcc577ffe0bd99334",
+        "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWtBanE3ZVBYbVFQQXNwZFlkNm52YzhOR2hKTEFXTWRtX3B0MkxhdWJNc0FtSDdjeF9Rd3R4d2h1bTlMR2JtY09lSl9FZVAyMll5Z01zM01UZF9MVzhYU2g0MFJEVjgtbnZTbEdORUt1ZFh1cnQzbjMtZjAxQjgzOHJUQU9uTG42OFdMZF81Qy16dkUzN0I3ekhCeDFZZXAwenJOQXRpMTNRWEtMRzFOYWVKMzhkcVl3ejExUExVT2sycVZSWHBYZWhqYWxGZE9z?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T01:32:41+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 128.149,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "653e0721d8250a0ec5",
+        "title": "Young Africans hired to play video games for Chinese players",
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published_at": "2026-12-17T01:28:36+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 128.081,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "f5fc00d886c07442fc",
+        "title": "Pearl Harbor historian shares the story of the war hero behind the USS Doris Miller - Hawaii Public Radio",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeG5zOXZWZmJMNy1iNkYwdVNxUlBZNURBbEw1X2piTV9Qc3ZKVlZ1LWdKbDZmQkx5djN0anBmLUVKVlVERm4tUDFwSjhxNWs2ajdzZTJIbG1YbGlEVXEyVmNzdS1nWHdPa3V4Z2RPekE4eVlsSmplM09VMWx6MUtLd1cyQTBFR0ZSeU5tUnpkQ3ltNUhCZUt2WEZ3aUFfOUxHR3BLMFJkU2lRQkxzOEdaOWRJZVp4OUtpUjBkeHlEcEN4ODV3bUFucXFWMlJmZU5CalUtTy1mbW9EWWtDbFE?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T01:22:00+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.971,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "44dd37ee324dfc3b02",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published_at": "2026-12-17T01:00:52+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.619,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "ae32b350b66c79a3f6",
+        "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+        "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-17T00:52:38+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.482,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "3320d738ff4821ba96",
+        "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXJkTUctLUpDZzN1VEo0eDRNVTVFSkh3SjItRHpFS1lEZHBtMUhIa0RqMVNhQVRvRXoyZFJSbE81Sm5ZQ0F4cU5ab1k2QXE5WkNmczJjTGlXemR0dDRicEJzeGM0MzlDMFBMcnNMdXNiN1MwVFluWjE2V2FOVlNiZk90UG53ME5sYktQR19VeWhlM2pNNWlBVnNLQUw0QmtvYjlMd0o3TEd4WHBOSExIYWszNUtsWlVpVHlvdU12VnAwVHpsWGpYZTZ1S2g5XzNrVEs2VEhzWV9UdTg?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T00:33:00+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.155,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "fc3272492384b1e44b",
+        "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published_at": "2026-12-17T00:30:57+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.121,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "bc4c35963c7f1710d2",
+        "title": "Canada's health-care system unprepared for major war, think-tank warns - CBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkNxT3NGUlI0ek4zRTFJWVJuVHhuTmdqWVAtZDN1MVpvRmVkaTg1MkwyZnRtU2xJT0t3QTUtYjRMVFNWem5seU1xRUtlcG5JLThUT3BDRGNSc3ZpZFZEaG1qMVFZSnllY09GNzQzd3EtN1BMdTI5ellNSUhkYWJDNWV2czc?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T00:30:12+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.108,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "da87043a3d889d6f15",
+        "title": "A last-ditch attempt for the NDAA in the House",
+        "url": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/",
+        "source": "The Hill",
+        "published_at": "2026-12-17T00:27:10+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 127.058,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "37934f8c820c23371a",
+        "title": "Another miserable night in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-17T00:07:52+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.736,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "a2669d5f4c73d4c0e7",
+        "title": "Moderates in Tehran make a renewed push for diplomacy - Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ydk1yR01NRmlkeG5XdFZCbTJ4eUtsSGZuTERWYXF2amFUNjBmcjZVWkZhNzJ6NUp6SEM2R0ExSjFNaG02Mm92RXZjQUUzdnlMM3c?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-17T00:06:05+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.706,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "eb1170aee0d2c7b5cc",
+        "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+        "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+        "source": "The Guardian World",
+        "published_at": "2026-12-17T00:01:58+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.638,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "57d92ad7c2f2e76775",
+        "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.605,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "81fff6a303ea894416",
+        "title": "Russia and Ukraine exchange prisoners in largest swap of war - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0pTZU5NdFQzTlJROURwc3R2X3N1SFdFZmFfM2J5Vnk5OVJ3dTByZUlkaFdfb0pZOFUwSkFadGk0Z2VXOGdpakJWaVVZZHhCWjVsd2VKZl91QW9SWGVUS25jUjQtUjhOd2NWa1M4UEhPS0dlU1JJVVpUM3pFb2NGRkxHQVdmZTBUdUl1RjhaNjh1ck9OcnpMY2VkUWJ3ZExIZDZIU3FZd1hWeC1WMnNaTVVsZDEwNTQ?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-16T23:56:06+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.54,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "5529d85e198bf69c0b",
+        "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+        "source": "The Guardian World",
+        "published_at": "2026-12-16T23:44:59+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.354,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "d01d97c23dd2542408",
+        "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+        "source": "The Guardian US",
+        "published_at": "2026-12-16T23:44:59+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.354,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "2b88215caa0bafe36d",
+        "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+        "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+        "source": "NYTimes World",
+        "published_at": "2026-12-16T23:36:22+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.211,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "4a1e3bd6c6b700f493",
+        "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+        "source": "NPR World",
+        "published_at": "2026-12-16T23:35:16+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.193,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "4b131d7d790b3ad434",
+        "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza - PBS",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFA1VTBmT2tBVlRWQ3RqQlhHbk9mZGJnQ01nR3Jfa1J0dldRSk5mZmRRbGhzOUdEdm15WGJVWTNXektEZnpiMDlmS2hvb1k5X0hHSmNpQWN1S1lHV3F0OFpFbk8tTms1elA0YjRQUVJJMVVvMXJuUV9HOUMzcWE0cVJkMDJUYmFIMG8wQ0xoVjJFRWFxSVROaVUxVmYtMHdfTTJXZFRmQkc2Zw?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-16T23:35:00+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.188,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "9b32c92f71d843a7ea",
+        "title": "Documentary ‘NAZA’ examines the civilian casualties of Israel’s war in Gaza - artscanvas.org",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEw0VVZvaUdvdlQ3UjRVNXJtLUZVWlpsWUNTclozRVZFd1FLMDUxSEJiTU5MMF9MWlpCUEFOMzdlZVN1MkJtNXlIY1BhM3RNbnpKdEcyU1QxNHlMWHR0aUd6cDdVQjNiamlvZEh1c280em5NaWxCcTVIQUNUTmVIdWM5ZWw5UDV1NkRUMGdrczUxM0RuMmVEM2kyNUNuUnc3akNTR0Rn?oc=5",
+        "source": "Google News Geopolitics",
+        "published_at": "2026-12-16T23:35:00+00:00",
+        "stickiness_score": 95,
+        "residual_contribution": 0.349469,
+        "expected_s2": 0.321917,
+        "observed_corrected": 0.671386,
+        "age_after_peak_hours": 126.188,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      }
+    ],
+    "max_stickiness": 95
+  },
+  {
+    "cycle_id": "71e2eaa1b9c82480fa",
+    "topic": "public_health",
+    "topic_label": "Public Health",
+    "started_at": "2026-12-15T20:23:42.882642+00:00",
+    "peaked_at": "2026-12-15T20:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 631,
+    "phase": "Cooling",
+    "verdict": "S2 likely",
+    "residual_dust": 0.28832457431131325,
+    "circadian_bias": 0.059152,
+    "peak_bin_index": 46,
+    "tail_bins": 10,
+    "fit": {
+      "tau_hours": 132,
+      "beta": 0.1,
+      "half_life_hours": 3.3793139542223303,
+      "log_r2": -0.045082543760895266,
+      "delta_aic_vs_exp": 6.393120981423387,
+      "coherence_left_hours": 105,
+      "residual_dust": 0.28832457431131325,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 0.903226,
+        "circadian_factor": 0.594568,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.038515,
+        "observed_corrected": 0.038515,
+        "observed_raw": 0.032258,
+        "circadian_factor": 0.550811,
+        "fit": 0.504119,
+        "residual": -0.465604
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.388063,
+        "observed_corrected": 0.388063,
+        "observed_raw": 0.322581,
+        "circadian_factor": 0.546888,
+        "fit": 0.479935,
+        "residual": -0.091872
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.213694,
+        "observed_corrected": 0.213694,
+        "observed_raw": 0.193548,
+        "circadian_factor": 0.595997,
+        "fit": 0.465575,
+        "residual": -0.251881
+      },
+      {
+        "x_hours": 12.0,
+        "observed": 0.420335,
+        "observed_corrected": 0.420335,
+        "observed_raw": 0.451613,
+        "circadian_factor": 0.707209,
+        "fit": 0.455302,
+        "residual": -0.034967
+      },
+      {
+        "x_hours": 15.0,
+        "observed": 0.333694,
+        "observed_corrected": 0.333694,
+        "observed_raw": 0.387097,
+        "circadian_factor": 0.76303,
+        "fit": 0.44729,
+        "residual": -0.113596
+      },
+      {
+        "x_hours": 18.0,
+        "observed": 0.525355,
+        "observed_corrected": 0.525355,
+        "observed_raw": 0.612903,
+        "circadian_factor": 0.767379,
+        "fit": 0.440718,
+        "residual": 0.084637
+      },
+      {
+        "x_hours": 21.0,
+        "observed": 0.953386,
+        "observed_corrected": 0.953386,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.691202,
+        "fit": 0.435144,
+        "residual": 0.518242
+      },
+      {
+        "x_hours": 24.0,
+        "observed": 0.784773,
+        "observed_corrected": 0.784773,
+        "observed_raw": 0.709677,
+        "circadian_factor": 0.595271,
+        "fit": 0.430304,
+        "residual": 0.354469
+      },
+      {
+        "x_hours": 27.0,
+        "observed": 0.389082,
+        "observed_corrected": 0.389082,
+        "observed_raw": 0.322581,
+        "circadian_factor": 0.545387,
+        "fit": 0.426026,
+        "residual": -0.036943
+      }
+    ],
+    "sticky_stories": [
+      {
+        "id": "ae4105a78d4b2714ad",
+        "title": "Raman announces appointment of new Los Angeles health advisors - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHdTcEtYMFhvZXV4eW9TVElRSjUtOHE0WlgzaUVNZ2E4bzN4bXRZYmp6R2QtS0tTYk5uVWx4OVdZMWNDcmVzWm1pMTg1aDZUdmM3LUtmaXRxOE4tRGQ2SFRmNHNIdG9RYkplLW93T040Y1l5SnM2N2FTb1ZQWGljdVdRaTRFLU5EX1VnX0lCSXh5Y3M2WmZpTXZkWnlsSXlVZGxOVFVLOTRMb1RNSHhubUdOTzc?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-17T02:02:00+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 29.638,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "59001db72c3cdbe82c",
+        "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+        "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published_at": "2026-12-17T01:42:43+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 29.317,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "056eae3e95a016c9d0",
+        "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-17T01:39:29+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 29.263,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "b60032603a7ee3810e",
+        "title": "Pine Lake senior participates in national public health panel - Iredell Free News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakpxTGFPSFdITWZCTU5pbk1wc2thdUN1TFdmQlQ4UDRDVnlYeE9KZU5VSjljX1prcmxSeE1lTmhFTzRUb3RmSjlfVHpxZW1NTnNLU05YakZrU3RlUm83Q0FhQ29jLUFIZ0d0OTBRbDlLOGVENEFrUkN6WUwwcUNoX0xsNldYcmxCVDdmUnNKWV8tX2R1T1R0Yk9nRGRVYlN4UkVvWmpWT2lBRkxyR1IzTm9VVQ?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-17T00:59:28+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 28.596,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "0c2fadba6962d75152",
+        "title": "FDA Updates Cinnamon Public Health Alert - The National Law Review",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EVzkwYXpma2VNWUxDNHBYSkwydExoSURTYjRuMnV3N2hsQXVMbUFmWE5mUG0yR19WMTVZN05GQ21JcXhWaEFKMWx3VEY2ekpmX21Cb0d1NVdjMzhNalZoX21PRWdDQ0xoMVo3X2xPZDlORFFjcXhQdGJKYXppQdIBgwFBVV95cUxPSDNKbTVCNXA4NTYyNk4wYm45Sks4eS01YWpyaF9Vc1Zjb0V3akZBQXRyM1hIVWVHYjA0VG02VGNtcE9CZGRjZVpmQjI2Sm1BeThLNTd2Mzk2RVM5dnZnZmVMZkhBZWhvUmZFcHBNU3pabDhEOW1ibWYwZF9QM1AySUpZMA?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-17T00:46:01+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 28.372,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "5a97c4ca504fd64033",
+        "title": "Artificial intelligence could uncover entirely new ways of treating cancer - The Institute of Cancer Research (ICR)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-17T00:05:17+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 27.693,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "8c7e3153426828a2ff",
+        "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+        "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+        "source": "The Guardian World",
+        "published_at": "2026-12-17T00:01:58+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 27.638,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "0a5c81a2634f923f68",
+        "title": "Paraquat and Parkinson’s disease: Why it’s time to phase out this toxic weed killer - Toxic-Free Future",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1Zoc1NXU0R6ZVBCUUMwaC1QSFRNYXdjbS1PN25WMjktUzJDTjhvSUdUd1NYaDZJdmVfQU04QkM4WERXZG1VVkRvejdVRUM1OGYtYUIyWDFTaS1abjNOYWJlTE5uSGJseWU2MlFUV3dpNGY5NkhsQTlPOHYxdVJjaUdZcFhZanFlNFFoN1JnbFhTM3JxNjV5UTBSTUdIM2pGZFlDZF8teloyRy1fcjhaLUVheTI?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-16T23:52:08+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 27.474,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "19586e8f36f5615c55",
+        "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-16T23:51:49+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 27.468,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "f320f53f7ccd3ddfea",
+        "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+        "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+        "source": "The Guardian Science",
+        "published_at": "2026-12-16T23:30:57+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 27.121,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "84d48ebcd10e5678f8",
+        "title": "C-U Public Health emergency shelter prepares for more guests as temperatures drop - IPM Newsroom",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVJjdEpfa3V3Z3lkTlJRakJ2WlczbGZxNzBWM2pnNk5EOWF1ekpwNGlhMUY5YlIxREo0eFp6RGUzZGRDbmh3Y1Z6OHB5SHE3MmgtYTVBMjlWUE9JVjZlb1hOdXFrSFpZOUpER1BwV00xVV9PaGx1S2hfN1ZEN19VZno5b3NzMXU0cEM3eTVaNHB6NFpRcHU0NHVhQ3NudTA0Vm1WV3FGVTJadw?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-16T23:09:14+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.426026,
+        "observed_corrected": 0.389082,
+        "age_after_peak_hours": 26.759,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      }
+    ],
+    "max_stickiness": 0
+  },
+  {
+    "cycle_id": "e6d43cb6ce717f1f9c",
+    "topic": "markets",
+    "topic_label": "Markets / Economy",
+    "started_at": "2026-12-10T20:23:42.882642+00:00",
+    "peaked_at": "2026-12-10T20:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 481,
+    "phase": "Cooling",
+    "verdict": "S2 likely",
+    "residual_dust": 0.20271550170808347,
+    "circadian_bias": 0.056522,
+    "peak_bin_index": 6,
+    "tail_bins": 50,
+    "fit": {
+      "tau_hours": 4,
+      "beta": 0.1,
+      "half_life_hours": 0.10240345315825243,
+      "log_r2": -0.13479765203821326,
+      "delta_aic_vs_exp": 48.38327992089377,
+      "coherence_left_hours": 0.0,
+      "residual_dust": 0.20271550170808347,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.597215,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.271424,
+        "observed_corrected": 0.271424,
+        "observed_raw": 0.25,
+        "circadian_factor": 0.549616,
+        "fit": 0.378461,
+        "residual": -0.107037
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.11763,
+        "observed_corrected": 0.11763,
+        "observed_raw": 0.107143,
+        "circadian_factor": 0.543687,
+        "fit": 0.352967,
+        "residual": -0.235337
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.034855,
+        "observed_corrected": 0.034855,
+        "observed_raw": 0.035714,
+        "circadian_factor": 0.611263,
+        "fit": 0.33808,
+        "residual": -0.303226
+      },
+      {
+        "x_hours": 12.0,
+        "observed": 0.14696,
+        "observed_corrected": 0.14696,
+        "observed_raw": 0.178571,
+        "circadian_factor": 0.725038,
+        "fit": 0.327547,
+        "residual": -0.180588
+      },
+      {
+        "x_hours": 15.0,
+        "observed": 0.223888,
+        "observed_corrected": 0.223888,
+        "observed_raw": 0.285714,
+        "circadian_factor": 0.761452,
+        "fit": 0.319401,
+        "residual": -0.095512
+      },
+      {
+        "x_hours": 18.0,
+        "observed": 0.33395,
+        "observed_corrected": 0.33395,
+        "observed_raw": 0.428571,
+        "circadian_factor": 0.76573,
+        "fit": 0.312763,
+        "residual": 0.021186
+      },
+      {
+        "x_hours": 21.0,
+        "observed": 0.775055,
+        "observed_corrected": 0.775055,
+        "observed_raw": 0.892857,
+        "circadian_factor": 0.688551,
+        "fit": 0.307167,
+        "residual": 0.467888
+      },
+      {
+        "x_hours": 24.0,
+        "observed": 0.318473,
+        "observed_corrected": 0.318473,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.602719,
+        "fit": 0.302331,
+        "residual": 0.016141
+      },
+      {
+        "x_hours": 27.0,
+        "observed": 0.29114,
+        "observed_corrected": 0.29114,
+        "observed_raw": 0.25,
+        "circadian_factor": 0.51615,
+        "fit": 0.298077,
+        "residual": -0.006937
+      },
+      {
+        "x_hours": 30.0,
+        "observed": 0.089234,
+        "observed_corrected": 0.089234,
+        "observed_raw": 0.071429,
+        "circadian_factor": 0.47765,
+        "fit": 0.29428,
+        "residual": -0.205046
+      },
+      {
+        "x_hours": 33.0,
+        "observed": 0.040273,
+        "observed_corrected": 0.040273,
+        "observed_raw": 0.035714,
+        "circadian_factor": 0.529023,
+        "fit": 0.290853,
+        "residual": -0.250579
+      },
+      {
+        "x_hours": 36.0,
+        "observed": 0.108942,
+        "observed_corrected": 0.108942,
+        "observed_raw": 0.107143,
+        "circadian_factor": 0.586929,
+        "fit": 0.287731,
+        "residual": -0.178789
+      },
+      {
+        "x_hours": 39.0,
+        "observed": 0.065011,
+        "observed_corrected": 0.065011,
+        "observed_raw": 0.071429,
+        "circadian_factor": 0.655532,
+        "fit": 0.284864,
+        "residual": -0.219854
+      },
+      {
+        "x_hours": 42.0,
+        "observed": 0.192514,
+        "observed_corrected": 0.192514,
+        "observed_raw": 0.214286,
+        "circadian_factor": 0.664052,
+        "fit": 0.282216,
+        "residual": -0.089702
+      },
+      {
+        "x_hours": 45.0,
+        "observed": 0.325986,
+        "observed_corrected": 0.325986,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.589161,
+        "fit": 0.279755,
+        "residual": 0.046231
+      },
+      {
+        "x_hours": 48.0,
+        "observed": 0.374513,
+        "observed_corrected": 0.374513,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.512992,
+        "fit": 0.277457,
+        "residual": 0.097056
+      },
+      {
+        "x_hours": 51.0,
+        "observed": 0.09164,
+        "observed_corrected": 0.09164,
+        "observed_raw": 0.071429,
+        "circadian_factor": 0.465076,
+        "fit": 0.275302,
+        "residual": -0.183662
+      },
+      {
+        "x_hours": 54.0,
+        "observed": 0.045816,
+        "observed_corrected": 0.045816,
+        "observed_raw": 0.035714,
+        "circadian_factor": 0.465019,
+        "fit": 0.273274,
+        "residual": -0.227458
+      },
+      {
+        "x_hours": 57.0,
+        "observed": 0.080951,
+        "observed_corrected": 0.080951,
+        "observed_raw": 0.071429,
+        "circadian_factor": 0.527166,
+        "fit": 0.271359,
+        "residual": -0.190409
+      },
+      {
+        "x_hours": 60.0,
+        "observed": 0.211521,
+        "observed_corrected": 0.211521,
+        "observed_raw": 0.214286,
+        "circadian_factor": 0.604816,
+        "fit": 0.269545,
+        "residual": -0.058024
+      },
+      {
+        "x_hours": 63.0,
+        "observed": 0.29027,
+        "observed_corrected": 0.29027,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.660796,
+        "fit": 0.267822,
+        "residual": 0.022448
+      },
+      {
+        "x_hours": 66.0,
+        "observed": 0.291712,
+        "observed_corrected": 0.291712,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.657438,
+        "fit": 0.266182,
+        "residual": 0.02553
+      },
+      {
+        "x_hours": 69.0,
+        "observed": 0.287293,
+        "observed_corrected": 0.287293,
+        "observed_raw": 0.285714,
+        "circadian_factor": 0.594663,
+        "fit": 0.264617,
+        "residual": 0.022676
+      },
+      {
+        "x_hours": 72.0,
+        "observed": 0.170056,
+        "observed_corrected": 0.170056,
+        "observed_raw": 0.142857,
+        "circadian_factor": 0.501265,
+        "fit": 0.263121,
+        "residual": -0.093065
+      },
+      {
+        "x_hours": 75.0,
+        "observed": 0.039667,
+        "observed_corrected": 0.039667,
+        "observed_raw": 0.035714,
+        "circadian_factor": 0.537109,
+        "fit": 0.261688,
+        "residual": -0.222021
+      },
+      {
+        "x_hours": 78.0,
+        "observed": 0.386064,
+        "observed_corrected": 0.386064,
+        "observed_raw": 0.357143,
+        "circadian_factor": 0.552211,
+        "fit": 0.260313,
+        "residual": 0.125751
+      },
+      {
+        "x_hours": 81.0,
+        "observed": 0.423658,
+        "observed_corrected": 0.423658,
+        "observed_raw": 0.428571,
+        "circadian_factor": 0.60376,
+        "fit": 0.258991,
+        "residual": 0.164666
+      },
+      {
+        "x_hours": 84.0,
+        "observed": 0.06154,
+        "observed_corrected": 0.06154,
+        "observed_raw": 0.071429,
+        "circadian_factor": 0.693322,
+        "fit": 0.25772,
+        "residual": -0.19618
+      },
+      {
+        "x_hours": 87.0,
+        "observed": 0.194325,
+        "observed_corrected": 0.194325,
+        "observed_raw": 0.25,
+        "circadian_factor": 0.767664,
+        "fit": 0.256494,
+        "residual": -0.06217
+      },
+      {
+        "x_hours": 90.0,
+        "observed": 0.250696,
+        "observed_corrected": 0.250696,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.765119,
+        "fit": 0.255312,
+        "residual": -0.004616
+      },
+      {
+        "x_hours": 93.0,
+        "observed": 0.247806,
+        "observed_corrected": 0.247806,
+        "observed_raw": 0.285714,
+        "circadian_factor": 0.688908,
+        "fit": 0.25417,
+        "residual": -0.006363
+      },
+      {
+        "x_hours": 96.0,
+        "observed": 0.316861,
+        "observed_corrected": 0.316861,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.605674,
+        "fit": 0.253065,
+        "residual": 0.063796
+      },
+      {
+        "x_hours": 99.0,
+        "observed": 0.470107,
+        "observed_corrected": 0.470107,
+        "observed_raw": 0.428571,
+        "circadian_factor": 0.544013,
+        "fit": 0.251996,
+        "residual": 0.218112
+      },
+      {
+        "x_hours": 102.0,
+        "observed": 0.353356,
+        "observed_corrected": 0.353356,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.542716,
+        "fit": 0.250959,
+        "residual": 0.102397
+      },
+      {
+        "x_hours": 105.0,
+        "observed": 0.069835,
+        "observed_corrected": 0.069835,
+        "observed_raw": 0.071429,
+        "circadian_factor": 0.611224,
+        "fit": 0.249954,
+        "residual": -0.180119
+      },
+      {
+        "x_hours": 108.0,
+        "observed": 0.124027,
+        "observed_corrected": 0.124027,
+        "observed_raw": 0.142857,
+        "circadian_factor": 0.687783,
+        "fit": 0.248978,
+        "residual": -0.124951
+      },
+      {
+        "x_hours": 111.0,
+        "observed": 0.249058,
+        "observed_corrected": 0.249058,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.770003,
+        "fit": 0.24803,
+        "residual": 0.001028
+      },
+      {
+        "x_hours": 114.0,
+        "observed": 0.251562,
+        "observed_corrected": 0.251562,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.762407,
+        "fit": 0.247109,
+        "residual": 0.004454
+      },
+      {
+        "x_hours": 117.0,
+        "observed": 0.285808,
+        "observed_corrected": 0.285808,
+        "observed_raw": 0.321429,
+        "circadian_factor": 0.67181,
+        "fit": 0.246212,
+        "residual": 0.039596
+      },
+      {
+        "x_hours": 120.0,
+        "observed": 0.815558,
+        "observed_corrected": 0.815558,
+        "observed_raw": 0.821429,
+        "circadian_factor": 0.601559,
+        "fit": 0.245339,
+        "residual": 0.570219
+      },
+      {
+        "x_hours": 123.0,
+        "observed": 0.11669,
+        "observed_corrected": 0.11669,
+        "observed_raw": 0.107143,
+        "circadian_factor": 0.547878,
+        "fit": 0.244488,
+        "residual": -0.127798
+      },
+      {
+        "x_hours": 126.0,
+        "observed": 0.11424,
+        "observed_corrected": 0.11424,
+        "observed_raw": 0.107143,
+        "circadian_factor": 0.559791,
+        "fit": 0.243658,
+        "residual": -0.129418
+      },
+      {
+        "x_hours": 129.0,
+        "observed": 0.206502,
+        "observed_corrected": 0.206502,
+        "observed_raw": 0.214286,
+        "circadian_factor": 0.619355,
+        "fit": 0.242849,
+        "residual": -0.036347
+      },
+      {
+        "x_hours": 132.0,
+        "observed": 0.73101,
+        "observed_corrected": 0.73101,
+        "observed_raw": 0.857143,
+        "circadian_factor": 0.700463,
+        "fit": 0.242059,
+        "residual": 0.48895
+      },
+      {
+        "x_hours": 135.0,
+        "observed": 0.195592,
+        "observed_corrected": 0.195592,
+        "observed_raw": 0.25,
+        "circadian_factor": 0.76269,
+        "fit": 0.241288,
+        "residual": -0.045697
+      },
+      {
+        "x_hours": 138.0,
+        "observed": 0.443403,
+        "observed_corrected": 0.443403,
+        "observed_raw": 0.571429,
+        "circadian_factor": 0.76899,
+        "fit": 0.240534,
+        "residual": 0.202868
+      },
+      {
+        "x_hours": 141.0,
+        "observed": 0.334366,
+        "observed_corrected": 0.334366,
+        "observed_raw": 0.392857,
+        "circadian_factor": 0.703162,
+        "fit": 0.239798,
+        "residual": 0.094568
+      },
+      {
+        "x_hours": 144.0,
+        "observed": 0.565414,
+        "observed_corrected": 0.565414,
+        "observed_raw": 0.571429,
+        "circadian_factor": 0.603703,
+        "fit": 0.239077,
+        "residual": 0.326337
+      },
+      {
+        "x_hours": 147.0,
+        "observed": 0.392077,
+        "observed_corrected": 0.392077,
+        "observed_raw": 0.357143,
+        "circadian_factor": 0.543503,
+        "fit": 0.238372,
+        "residual": 0.153705
+      }
+    ],
+    "sticky_stories": [
+      {
+        "id": "bea5da7a41d7b0e67d",
+        "title": "Housing market softening continues to regain momentum as the number of markets with falling home prices ticks up again - ResiClub",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHYwaGFsaUVKc25Nbno5QWkySUVXaXk1cW84S0pMN01lUlZGQXJIWHh0YVFMOHlFZXo2S2luWXl1UWgwVTItUk8wd3FGdjRSWTY4dVh6MF94ZFp2SERHY3pneU9wczJlOVJFYmN6OEw4SkNQMVg0bG9vQk5KbzFzUXZyLVZPWlZ1bHJVYncxbFRFRnZhUTVtWVNoWkkwNFcteS04aQ?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T01:59:57+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 149.604,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "94c3c7877b32f15ede",
+        "title": "Stocks rally ahead on cues from Wall Street, central banks loom - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T01:57:11+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 149.558,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "9bcd5c2813b55c8060",
+        "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTzU3NnBGcWVST0xqeFl2SDVvUUliM1hVdTdSX2cxeXhNdWZaQjJUUnExTUo1aGNUck9xWHFMUXhCRl90bWhZVTRmSWFiZ1FjNFBzLVZpWmJnZW03UzhGSEhHcXExaU1SVXNsUFJoVFZRSnE4aHg3QnZ2RXZ4RG9fZFJhSHpMdjczdnU1MENwV0tOR3ZtaThF?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T01:20:00+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 148.938,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "52efcb363edc88d6b0",
+        "title": "New Zealand Economy Weaker Than Expected in Third Quarter - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTWVNTWNKOHVPZl95SkJzRnZTYkxnNUhuOGVKZ2E0UDgxd0tTbWN0WEZQZkU5bnVmMXJIejUyOVVUckhFdGFycWZFUkdUR2h3QlZpWmhScjhRd2RnUmFFU1lqbkczWVVXSVpNOTRGVGdvdG5NNS1nYUlXUFFGN0FuekJYY0NjcHcweFRiVmViaHB5bkc4NVlScTJ3?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T01:19:00+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 148.921,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "e1af9944c6ba03067c",
+        "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+        "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-17T01:02:48+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 148.651,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "a3b43947f331899485",
+        "title": "We want enough bad news to tame inflation, but not enough to derail the economy, says Jim Cramer - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5PU2dtUGRnU05ESHZqZEhYMGJxaUhlQnRtdk1ObkpLZWpqV2lfNGFXaE9vSFpMWGFQRDlsel9XaDBaVHlWRDYzZWxLSXhfSl9XTEdESWFId2tqSDBRMEJmYVV4ZHNpdzZGZGhncTlPRzJKTnE2VTBweWs2bWlnZTZ3TUxOVFdmU0lxM3ktYXR3QmRKeU8wYy1BaUx5OGRJTlBpSUg3WV9VX2d6SmM2bkhFVGtZMk9pSW13dnI5VzQ1V3cxMHVISHF6NXBCMGJBSWlz?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T00:18:34+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 147.914,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "ea7ba8e96f63abecf4",
+        "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU21Id2NvSEJCLTFmd0lTS2RSY2FZOXNqQ1FaeTRyc284VzVySF9YWHRIaDdkczRMd0JJeWZuSTVsVXNtWVJwMnI2dk5URWJva29xT2UxWnU5OWt6MHlXTkhpeGxKakhEeXpOVnBhNFA3LTZtbUVSY0ZOZFZfSnMzVU1UNDRYQThyYUZQYXd3bUpvME1PbGc4TkZWTUplUVFwNFJ4cTZKYnMzUDV5X3JfUE4wVQ?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-17T00:06:00+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 147.705,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "8e612a9d7f0b3c6a14",
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-17T00:01:01+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 147.622,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "4018b4ccf1012e3099",
+        "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+        "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published_at": "2026-12-16T23:57:32+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 147.564,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      },
+      {
+        "id": "bba6288c41435815e9",
+        "title": "Jim Cramer takes the temperature of the economy and giving key takeaways - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSjZoUDlCbm1FMGFQQUR2aHNyRURJRnVZakpGellsa3RYYTNyaHlzODVhM3pOU19PRjItbEJHdVJYc0dTMnhxRXlMaHliTXVyOTRMOFBrVnNCMUt4a0NMSVlMYUdjT1lFQUwyMW42NV9FMUdTU0d4Zi1YdTdWbmVXTjFaRzctRGpUQU9kQlFNeDRBbldwcnNwdGVlNXVHVkw1ODQ0cTVHeGw1ZGFLMG9XVVpnQkg0UQ?oc=5",
+        "source": "Google News Markets",
+        "published_at": "2026-12-16T23:56:32+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153705,
+        "expected_s2": 0.238372,
+        "observed_corrected": 0.392077,
+        "age_after_peak_hours": 147.547,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor"
+      }
+    ],
+    "max_stickiness": 52
+  },
+  {
+    "cycle_id": "509fe26eb8f177fabf",
+    "topic": "space_science",
+    "topic_label": "Space / Science",
+    "started_at": "2026-12-16T14:23:42.882642+00:00",
+    "peaked_at": "2026-12-16T14:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 261,
+    "phase": "Cooling",
+    "verdict": "S2 likely",
+    "residual_dust": 0.025889561187861027,
+    "circadian_bias": 0.064112,
+    "peak_bin_index": 52,
+    "tail_bins": 4,
+    "fit": {
+      "tau_hours": 12,
+      "beta": 2.0,
+      "half_life_hours": 9.990655333892372,
+      "log_r2": 0.9852843453089593,
+      "delta_aic_vs_exp": 8.66076469507438,
+      "coherence_left_hours": 3,
+      "residual_dust": 0.025889561187861027,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.769113,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.940414,
+        "observed_corrected": 0.940414,
+        "observed_raw": 0.846154,
+        "circadian_factor": 0.692797,
+        "fit": 0.939413,
+        "residual": 0.001001
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.803575,
+        "observed_corrected": 0.803575,
+        "observed_raw": 0.615385,
+        "circadian_factor": 0.589675,
+        "fit": 0.778801,
+        "residual": 0.024774
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.542824,
+        "observed_corrected": 0.542824,
+        "observed_raw": 0.384615,
+        "circadian_factor": 0.54497,
+        "fit": 0.569783,
+        "residual": -0.026959
+      }
+    ],
+    "sticky_stories": [
+      {
+        "id": "5e9ba98ef52a926821",
+        "title": "NASA receives first images from Nancy Grace Roman Space Telescope - WKYC",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbmxUSzJpZ1VpazNKSjUwZ3luNmlBaURhcXJDek8zTGdlWVdNeThERHZ5ZXJnNy1tejNaSFQ2SUlvd00ycDlhR0dVb2RJeTEzNXdHOHFIVFI5LU41RnhYWWtFWFRKU08wX1R3N2ZidUpkMFJaZFJhaHhzRkV4cUJZQ3J5VjhrN2VpeVhxNXlPVEdnUEQ1OFFES1c0TlgxLVhoWDF3UVJJcDN5R0xPenBfVUVXRU1vdjVmeXYyZTVPOE5HX2tqYm5ad2dMMXhnVV9nRTFJRUVJTmlMbDRrd3c?oc=5",
+        "source": "Google News Space Science",
+        "published_at": "2026-12-17T01:39:00+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 11.255,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "826a4dcade2bfb7bc0",
+        "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+        "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+        "source": "NYTimes Home",
+        "published_at": "2026-12-17T01:06:03+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 10.706,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "3d8fcb690d20738bed",
+        "title": "I’M LIKE SOME KIND OF SUPERNOVA 🌌 LOOK: NASA shares a photo of galaxy ESO 480-G11 captured by the Hubble Space Telescope, featuring a small blue dot below its center that is actually a supernova, or the explosive death of a massive star. The stellar explosion is among the 100 supernovae that Hubble will observe to help astronomers better measure the expansion of the universe. Courtesy: NASA Hubble/IG Visit gmanetwork.com/news for more updates. - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0FkeGItUGE3YndTT0hMejFNeWVfSHhFYXNUMDV5b1hmQjdlMVFCaTd4VHpkMnppdGM4X3E0Rk5HQ1dxUXhVdlE0OWpRWjJ1Rk5sNjdqZFkxSC1EUWlpdVNRX3pNeVlZeGFLcm5Ud0lXd0JsdTJUb1FpRmdJV3dDQVdyNDBKQ2c4d2lKOXcxdjFoMDJfRzI5czBIRTNMT3UzT1E0ckJOd2YzaE15OU9pZGJIQmNBYjA2YnphTDNFOU5sU0twbjY3ZkRldkwwcG9yQWtr?oc=5",
+        "source": "Google News Space Science",
+        "published_at": "2026-12-17T00:25:15+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 10.026,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "f382231ad5a58102c0",
+        "title": "First images transmitted back from Nancy Grace Roman Space Telescope - WKYC",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbTZXNmFVY0ktNG9RdEZMTnlXdThEbENJLVRPTXhSeHRpQS1FQ0g5T1QxUl9VTUtTUGhTeG12YmlJOFNoOUE5NVo4ZlFIZnRrbUhKQU02eEVSOVRJLXZITk12eF9IVGdORXRYQWVRS180N0lzanAzOXRyeFJYS3VNQUtybEd4NlY3QkRVY1dTVGZtQ2lxQXRYZXFFczZ2bURXeVZDMzIza3RuU1RrSFhMSWJWR2VnR25LVTJjY1hYUVdrb2E3ZHFSU3kwOHB1SXZKQXVpSlFtNA?oc=5",
+        "source": "Google News Space Science",
+        "published_at": "2026-12-17T00:05:00+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 9.688,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "42d89277ac19fe758e",
+        "title": "Two private ISS missions still need a ride to space. Can SpaceX come to the rescue? - Mashable",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRzBYajNBTXBrVDY2TUo1TnZvd25MRVpTU2RKaWhqdkMySENUU3B5bG1xQkgtd05nMml3Z255Tmc5U0t2UlhUMllITTZUZ0I5eE04eGpJRWFHYVlMeFBZR01QbmJsVTQyZE4wek13VEUwb2JYWVRwZU51VDhFbGZGbmwtOEM?oc=5",
+        "source": "Google News Space Science",
+        "published_at": "2026-12-16T23:49:01+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 9.422,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "76cb5673682e1a1b37",
+        "title": "Semiconductor technology heads into space aboard new European weather satellite - Phys.org",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzdBY05qakhITzYya3E2MllvcjBpUjZydDRvRUdra013cnJFd255WjhZYms5dmdEeFZUa2wwQ0F3Qjh4dEhVcFVIOWpvOUwwMW5Gek9tZkszQlBoU3JaeHl3b2g4aTk3eXNscmFVUWxRanktVVBBVHRWalVjUVlVUXN6WWV6QTlD?oc=5",
+        "source": "Google News Climate",
+        "published_at": "2026-12-16T23:10:02+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 8.772,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "95ba1c1071557c8a45",
+        "title": "NASA’s Roman Space Telescope captures high-res view of 10 million stars in the Large Magellanic Cloud - The Brighter Side of News",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTWFHR1ZxaEVRTVc4VkUtV1ZXTE5WTDFzYm42azQ5aW9IS19nUnU0U0g0aTFieDF2VDhuamhzQzJ1elJwbWREbkRFeVNFdXpZUmRzbU1lbXVkX3k0Z3RkVHgxekM0VjQ3WXNkcVFKbFl6cm80RFlScXBLaEVuUGxvZHNnMlJIMVFWamFjNEhhYXI0eTFBOGNrWkU0UEMxZ3Rzekd5WEs4RlkyRHViVEg3ci1DOUNkY2ROdnBwSkNJRlA1T0RVMW9saWFrMkVyYVFYQVhoSm1n?oc=5",
+        "source": "Google News Space Science",
+        "published_at": "2026-12-16T23:07:00+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 8.721,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      },
+      {
+        "id": "0889396452c2097ea4",
+        "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+        "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+        "source": "NASA Breaking News",
+        "published_at": "2026-12-16T23:03:19+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.569783,
+        "observed_corrected": 0.542824,
+        "age_after_peak_hours": 8.66,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      }
+    ],
+    "max_stickiness": 0
+  },
+  {
+    "cycle_id": "233ba3d99300553e75",
+    "topic": "energy",
+    "topic_label": "Energy",
+    "started_at": "2026-12-16T08:23:42.882642+00:00",
+    "peaked_at": "2026-12-16T08:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 96,
+    "phase": "Residual dust tail",
+    "verdict": "tied / mixed",
+    "residual_dust": 0.22844937910034543,
+    "circadian_bias": 0.064387,
+    "peak_bin_index": 50,
+    "tail_bins": 6,
+    "fit": {
+      "tau_hours": 90,
+      "beta": 0.1,
+      "half_life_hours": 2.3040776960606797,
+      "log_r2": 0.2833988065579581,
+      "delta_aic_vs_exp": 1.5535528145512174,
+      "coherence_left_hours": 75,
+      "residual_dust": 0.22844937910034543,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.72602,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.322633,
+        "observed_corrected": 0.322633,
+        "observed_raw": 0.333333,
+        "circadian_factor": 0.75003,
+        "fit": 0.490816,
+        "residual": -0.168183
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.527633,
+        "observed_corrected": 0.527633,
+        "observed_raw": 0.555556,
+        "circadian_factor": 0.76462,
+        "fit": 0.466375,
+        "residual": 0.061258
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.600617,
+        "observed_corrected": 0.600617,
+        "observed_raw": 0.555556,
+        "circadian_factor": 0.671943,
+        "fit": 0.451885,
+        "residual": 0.148733
+      },
+      {
+        "x_hours": 12.0,
+        "observed": 0.668473,
+        "observed_corrected": 0.668473,
+        "observed_raw": 0.555556,
+        "circadian_factor": 0.603896,
+        "fit": 0.441529,
+        "residual": 0.226944
+      },
+      {
+        "x_hours": 15.0,
+        "observed": 0.145461,
+        "observed_corrected": 0.145461,
+        "observed_raw": 0.111111,
+        "circadian_factor": 0.554499,
+        "fit": 0.433459,
+        "residual": -0.287997
+      }
+    ],
+    "sticky_stories": [
+      {
+        "id": "dd248a219c2a92ae3c",
+        "title": "Snow moving through much of New Hampshire; High wind gusts ahead - WMUR",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2hBSUgzLXg3My1xTFdESTZ0VFBlX0tCRUo0NWlJcEN5X1hCdXd5QUk2aUk0UU5ra0FRTXlnUnVkcDdrVHlzak9Ra093TUZxdkliZndOZ2pPVkgzNGxGcDRtNXhoSFF1UFg1SHNGeThxUEF4RkR5TDNzMnJhcXBoRw?oc=5",
+        "source": "Google News Climate",
+        "published_at": "2026-12-16T23:48:00+00:00",
+        "stickiness_score": 0,
+        "residual_contribution": 0.0,
+        "expected_s2": 0.433459,
+        "observed_corrected": 0.145461,
+        "age_after_peak_hours": 15.405,
+        "post_lambda_q": false,
+        "role": "decays with baseline"
+      }
+    ],
+    "max_stickiness": 0
+  },
+  {
+    "cycle_id": "d0961a62d80515609f",
+    "topic": "culture_media",
+    "topic_label": "Culture / Media",
+    "started_at": "2026-12-10T02:23:42.882642+00:00",
+    "peaked_at": "2026-12-10T02:23:42.882642+00:00",
+    "ended_at": "2026-12-16T23:23:42.882642+00:00",
+    "archived_at": "2026-12-17T02:23:42.882642+00:00",
+    "article_count": 91,
+    "phase": "Residual dust tail",
+    "verdict": "S2 likely",
+    "residual_dust": 0.24388281689998464,
+    "circadian_bias": 0.055553,
+    "peak_bin_index": 0,
+    "tail_bins": 56,
+    "fit": {
+      "tau_hours": 30,
+      "beta": 0.1,
+      "half_life_hours": 0.7680258986868932,
+      "log_r2": -0.009917495944155252,
+      "delta_aic_vs_exp": 41.39680439073757,
+      "coherence_left_hours": 0.0,
+      "residual_dust": 0.24388281689998464,
+      "beta_grid_min": null,
+      "beta_at_grid_floor": null,
+      "beta_grid_version": null
+    },
+    "series": [
+      {
+        "x_hours": 0.0,
+        "observed": 1.0,
+        "observed_corrected": 1.0,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.540348,
+        "fit": 1.0,
+        "residual": 0.0
+      },
+      {
+        "x_hours": 3.0,
+        "observed": 0.167627,
+        "observed_corrected": 0.167627,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.644531,
+        "fit": 0.451885,
+        "residual": -0.284258
+      },
+      {
+        "x_hours": 6.0,
+        "observed": 0.466151,
+        "observed_corrected": 0.466151,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.6961,
+        "fit": 0.426843,
+        "residual": 0.039308
+      },
+      {
+        "x_hours": 9.0,
+        "observed": 0.280709,
+        "observed_corrected": 0.280709,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.769898,
+        "fit": 0.412067,
+        "residual": -0.131359
+      },
+      {
+        "x_hours": 12.0,
+        "observed": 0.138994,
+        "observed_corrected": 0.138994,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.777305,
+        "fit": 0.401542,
+        "residual": -0.262548
+      },
+      {
+        "x_hours": 15.0,
+        "observed": 0.644884,
+        "observed_corrected": 0.644884,
+        "observed_raw": 0.8,
+        "circadian_factor": 0.670618,
+        "fit": 0.393359,
+        "residual": 0.251525
+      },
+      {
+        "x_hours": 18.0,
+        "observed": 0.727948,
+        "observed_corrected": 0.727948,
+        "observed_raw": 0.8,
+        "circadian_factor": 0.594485,
+        "fit": 0.386664,
+        "residual": 0.341284
+      },
+      {
+        "x_hours": 21.0,
+        "observed": 0.598276,
+        "observed_corrected": 0.598276,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.541942,
+        "fit": 0.380998,
+        "residual": 0.217278
+      },
+      {
+        "x_hours": 24.0,
+        "observed": 0.202808,
+        "observed_corrected": 0.202808,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.532726,
+        "fit": 0.376088,
+        "residual": -0.17328
+      },
+      {
+        "x_hours": 27.0,
+        "observed": 0.183817,
+        "observed_corrected": 0.183817,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.587763,
+        "fit": 0.371755,
+        "residual": -0.187938
+      },
+      {
+        "x_hours": 30.0,
+        "observed": 0.154371,
+        "observed_corrected": 0.154371,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.699877,
+        "fit": 0.367879,
+        "residual": -0.213508
+      },
+      {
+        "x_hours": 33.0,
+        "observed": 0.138659,
+        "observed_corrected": 0.138659,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.779183,
+        "fit": 0.364373,
+        "residual": -0.225714
+      },
+      {
+        "x_hours": 36.0,
+        "observed": 0.284799,
+        "observed_corrected": 0.284799,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.759171,
+        "fit": 0.361173,
+        "residual": -0.076374
+      },
+      {
+        "x_hours": 39.0,
+        "observed": 0.480598,
+        "observed_corrected": 0.480598,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.676299,
+        "fit": 0.358229,
+        "residual": 0.122369
+      },
+      {
+        "x_hours": 42.0,
+        "observed": 0.339909,
+        "observed_corrected": 0.339909,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.635722,
+        "fit": 0.355504,
+        "residual": -0.015595
+      },
+      {
+        "x_hours": 45.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.465258,
+        "fit": 0.352967,
+        "residual": -0.352967
+      },
+      {
+        "x_hours": 48.0,
+        "observed": 0.231928,
+        "observed_corrected": 0.231928,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.465838,
+        "fit": 0.350595,
+        "residual": -0.118667
+      },
+      {
+        "x_hours": 51.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.52238,
+        "fit": 0.348368,
+        "residual": -0.348368
+      },
+      {
+        "x_hours": 54.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.598732,
+        "fit": 0.346269,
+        "residual": -0.346269
+      },
+      {
+        "x_hours": 57.0,
+        "observed": 0.653244,
+        "observed_corrected": 0.653244,
+        "observed_raw": 0.8,
+        "circadian_factor": 0.661673,
+        "fit": 0.344283,
+        "residual": 0.30896
+      },
+      {
+        "x_hours": 60.0,
+        "observed": 0.164157,
+        "observed_corrected": 0.164157,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.658156,
+        "fit": 0.342401,
+        "residual": -0.178244
+      },
+      {
+        "x_hours": 63.0,
+        "observed": 0.189378,
+        "observed_corrected": 0.189378,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.570505,
+        "fit": 0.340611,
+        "residual": -0.151233
+      },
+      {
+        "x_hours": 66.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.510811,
+        "fit": 0.338904,
+        "residual": -0.338904
+      },
+      {
+        "x_hours": 69.0,
+        "observed": 0.23395,
+        "observed_corrected": 0.23395,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.461812,
+        "fit": 0.337275,
+        "residual": -0.103324
+      },
+      {
+        "x_hours": 72.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.468597,
+        "fit": 0.335715,
+        "residual": -0.335715
+      },
+      {
+        "x_hours": 75.0,
+        "observed": 0.200948,
+        "observed_corrected": 0.200948,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.537657,
+        "fit": 0.334219,
+        "residual": -0.133272
+      },
+      {
+        "x_hours": 78.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.598732,
+        "fit": 0.332783,
+        "residual": -0.332783
+      },
+      {
+        "x_hours": 81.0,
+        "observed": 0.166745,
+        "observed_corrected": 0.166745,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.64794,
+        "fit": 0.331401,
+        "residual": -0.164656
+      },
+      {
+        "x_hours": 84.0,
+        "observed": 0.331584,
+        "observed_corrected": 0.331584,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.651667,
+        "fit": 0.33007,
+        "residual": 0.001514
+      },
+      {
+        "x_hours": 87.0,
+        "observed": 0.725435,
+        "observed_corrected": 0.725435,
+        "observed_raw": 0.8,
+        "circadian_factor": 0.596204,
+        "fit": 0.328787,
+        "residual": 0.396648
+      },
+      {
+        "x_hours": 90.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.510811,
+        "fit": 0.327547,
+        "residual": -0.327547
+      },
+      {
+        "x_hours": 93.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.540998,
+        "fit": 0.326349,
+        "residual": -0.326349
+      },
+      {
+        "x_hours": 96.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.54488,
+        "fit": 0.325189,
+        "residual": -0.325189
+      },
+      {
+        "x_hours": 99.0,
+        "observed": 0.538953,
+        "observed_corrected": 0.538953,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.601455,
+        "fit": 0.324065,
+        "residual": 0.214888
+      },
+      {
+        "x_hours": 102.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.696199,
+        "fit": 0.322975,
+        "residual": -0.322975
+      },
+      {
+        "x_hours": 105.0,
+        "observed": 0.285724,
+        "observed_corrected": 0.285724,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.756272,
+        "fit": 0.321917,
+        "residual": -0.036193
+      },
+      {
+        "x_hours": 108.0,
+        "observed": 0.139238,
+        "observed_corrected": 0.139238,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.775942,
+        "fit": 0.320889,
+        "residual": -0.181651
+      },
+      {
+        "x_hours": 111.0,
+        "observed": 0.150103,
+        "observed_corrected": 0.150103,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.719777,
+        "fit": 0.31989,
+        "residual": -0.169787
+      },
+      {
+        "x_hours": 114.0,
+        "observed": 0.539206,
+        "observed_corrected": 0.539206,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.6015,
+        "fit": 0.318918,
+        "residual": 0.220288
+      },
+      {
+        "x_hours": 117.0,
+        "observed": 0.400162,
+        "observed_corrected": 0.400162,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.540022,
+        "fit": 0.317971,
+        "residual": 0.082191
+      },
+      {
+        "x_hours": 120.0,
+        "observed": 0.606809,
+        "observed_corrected": 0.606809,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.534153,
+        "fit": 0.317049,
+        "residual": 0.28976
+      },
+      {
+        "x_hours": 123.0,
+        "observed": 0.173302,
+        "observed_corrected": 0.173302,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.623427,
+        "fit": 0.31615,
+        "residual": -0.142849
+      },
+      {
+        "x_hours": 126.0,
+        "observed": 0.147446,
+        "observed_corrected": 0.147446,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.732751,
+        "fit": 0.315273,
+        "residual": -0.167827
+      },
+      {
+        "x_hours": 129.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.769224,
+        "fit": 0.314417,
+        "residual": -0.314417
+      },
+      {
+        "x_hours": 132.0,
+        "observed": 0.432651,
+        "observed_corrected": 0.432651,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.749182,
+        "fit": 0.313581,
+        "residual": 0.11907
+      },
+      {
+        "x_hours": 135.0,
+        "observed": 0.456051,
+        "observed_corrected": 0.456051,
+        "observed_raw": 0.6,
+        "circadian_factor": 0.711085,
+        "fit": 0.312763,
+        "residual": 0.143288
+      },
+      {
+        "x_hours": 138.0,
+        "observed": 0.356681,
+        "observed_corrected": 0.356681,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.606109,
+        "fit": 0.311965,
+        "residual": 0.044717
+      },
+      {
+        "x_hours": 141.0,
+        "observed": 0.795052,
+        "observed_corrected": 0.795052,
+        "observed_raw": 0.8,
+        "circadian_factor": 0.543657,
+        "fit": 0.311183,
+        "residual": 0.483869
+      },
+      {
+        "x_hours": 144.0,
+        "observed": 0.192113,
+        "observed_corrected": 0.192113,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.562383,
+        "fit": 0.310419,
+        "residual": -0.118306
+      },
+      {
+        "x_hours": 147.0,
+        "observed": 0.184428,
+        "observed_corrected": 0.184428,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.585817,
+        "fit": 0.30967,
+        "residual": -0.125242
+      },
+      {
+        "x_hours": 150.0,
+        "observed": 0.146331,
+        "observed_corrected": 0.146331,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.738334,
+        "fit": 0.308937,
+        "residual": -0.162606
+      },
+      {
+        "x_hours": 153.0,
+        "observed": 0.283665,
+        "observed_corrected": 0.283665,
+        "observed_raw": 0.4,
+        "circadian_factor": 0.761997,
+        "fit": 0.308218,
+        "residual": -0.024553
+      },
+      {
+        "x_hours": 156.0,
+        "observed": 0.145521,
+        "observed_corrected": 0.145521,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.742442,
+        "fit": 0.307514,
+        "residual": -0.161993
+      },
+      {
+        "x_hours": 159.0,
+        "observed": 0.780474,
+        "observed_corrected": 0.780474,
+        "observed_raw": 1.0,
+        "circadian_factor": 0.693318,
+        "fit": 0.306823,
+        "residual": 0.473651
+      },
+      {
+        "x_hours": 162.0,
+        "observed": 0.176645,
+        "observed_corrected": 0.176645,
+        "observed_raw": 0.2,
+        "circadian_factor": 0.611627,
+        "fit": 0.306146,
+        "residual": -0.129501
+      },
+      {
+        "x_hours": 165.0,
+        "observed": 0.0,
+        "observed_corrected": 0.0,
+        "observed_raw": 0.0,
+        "circadian_factor": 0.540998,
+        "fit": 0.305481,
+        "residual": -0.305481
+      }
+    ],
+    "sticky_stories": [],
+    "max_stickiness": 0
+  },
+  {
     "cycle_id": "d4a393a057a4ce1bb9",
     "topic": "geopolitics",
     "topic_label": "Geopolitics",
@@ -234919,2560 +238184,6 @@
         "role": "decays with baseline"
       }
     ],
-    "max_stickiness": 0
-  },
-  {
-    "cycle_id": "c66c8cc578e0375155",
-    "topic": "markets",
-    "topic_label": "Markets / Economy",
-    "started_at": "2026-11-18T19:38:33.676051+00:00",
-    "peaked_at": "2026-11-18T19:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 545,
-    "phase": "Cooling",
-    "verdict": "S2 likely",
-    "residual_dust": 0.2106374705379482,
-    "circadian_bias": 0.056166,
-    "peak_bin_index": 24,
-    "tail_bins": 32,
-    "fit": {
-      "tau_hours": 48,
-      "beta": 0.35,
-      "half_life_hours": 16.84445020432521,
-      "log_r2": 0.20814216245828254,
-      "delta_aic_vs_exp": 8.32468437201183,
-      "coherence_left_hours": 0.0,
-      "residual_dust": 0.2106374705379482,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.615477,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.723865,
-        "observed_corrected": 0.723865,
-        "observed_raw": 0.652174,
-        "circadian_factor": 0.553792,
-        "fit": 0.684594,
-        "residual": 0.039271
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.397009,
-        "observed_corrected": 0.397009,
-        "observed_raw": 0.347826,
-        "circadian_factor": 0.538365,
-        "fit": 0.616949,
-        "residual": -0.219941
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.268627,
-        "observed_corrected": 0.268627,
-        "observed_raw": 0.26087,
-        "circadian_factor": 0.597275,
-        "fit": 0.573149,
-        "residual": -0.304522
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.388461,
-        "observed_corrected": 0.388461,
-        "observed_raw": 0.434783,
-        "circadian_factor": 0.688123,
-        "fit": 0.540332,
-        "residual": -0.151871
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.71781,
-        "observed_corrected": 0.71781,
-        "observed_raw": 0.869565,
-        "circadian_factor": 0.744621,
-        "fit": 0.513978,
-        "residual": 0.203832
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.413531,
-        "observed_corrected": 0.413531,
-        "observed_raw": 0.521739,
-        "circadian_factor": 0.775192,
-        "fit": 0.491923,
-        "residual": -0.078393
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.451692,
-        "observed_corrected": 0.451692,
-        "observed_raw": 0.521739,
-        "circadian_factor": 0.710614,
-        "fit": 0.472953,
-        "residual": -0.021261
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.909916,
-        "observed_corrected": 0.909916,
-        "observed_raw": 0.913043,
-        "circadian_factor": 0.617319,
-        "fit": 0.456309,
-        "residual": 0.453606
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.911619,
-        "observed_corrected": 0.911619,
-        "observed_raw": 0.826087,
-        "circadian_factor": 0.556902,
-        "fit": 0.441488,
-        "residual": 0.470131
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.398813,
-        "observed_corrected": 0.398813,
-        "observed_raw": 0.347826,
-        "circadian_factor": 0.535886,
-        "fit": 0.428135,
-        "residual": -0.029322
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.228867,
-        "observed_corrected": 0.228867,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.58422,
-        "fit": 0.415991,
-        "residual": -0.187124
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.353316,
-        "observed_corrected": 0.353316,
-        "observed_raw": 0.391304,
-        "circadian_factor": 0.681622,
-        "fit": 0.40486,
-        "residual": -0.051543
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.361614,
-        "observed_corrected": 0.361614,
-        "observed_raw": 0.434783,
-        "circadian_factor": 0.738943,
-        "fit": 0.394592,
-        "residual": -0.032978
-      },
-      {
-        "x_hours": 42.0,
-        "observed": 0.345314,
-        "observed_corrected": 0.345314,
-        "observed_raw": 0.434783,
-        "circadian_factor": 0.773631,
-        "fit": 0.385066,
-        "residual": -0.039752
-      },
-      {
-        "x_hours": 45.0,
-        "observed": 0.52955,
-        "observed_corrected": 0.52955,
-        "observed_raw": 0.608696,
-        "circadian_factor": 0.70719,
-        "fit": 0.376189,
-        "residual": 0.153362
-      },
-      {
-        "x_hours": 48.0,
-        "observed": 0.779209,
-        "observed_corrected": 0.779209,
-        "observed_raw": 0.782609,
-        "circadian_factor": 0.618364,
-        "fit": 0.367879,
-        "residual": 0.41133
-      },
-      {
-        "x_hours": 51.0,
-        "observed": 0.537835,
-        "observed_corrected": 0.537835,
-        "observed_raw": 0.478261,
-        "circadian_factor": 0.549483,
-        "fit": 0.360074,
-        "residual": 0.17776
-      },
-      {
-        "x_hours": 54.0,
-        "observed": 0.057843,
-        "observed_corrected": 0.057843,
-        "observed_raw": 0.043478,
-        "circadian_factor": 0.461811,
-        "fit": 0.352718,
-        "residual": -0.294875
-      },
-      {
-        "x_hours": 57.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.50649,
-        "fit": 0.345766,
-        "residual": -0.345766
-      },
-      {
-        "x_hours": 60.0,
-        "observed": 0.277615,
-        "observed_corrected": 0.277615,
-        "observed_raw": 0.26087,
-        "circadian_factor": 0.578166,
-        "fit": 0.339178,
-        "residual": -0.061563
-      },
-      {
-        "x_hours": 63.0,
-        "observed": 0.284264,
-        "observed_corrected": 0.284264,
-        "observed_raw": 0.304348,
-        "circadian_factor": 0.657955,
-        "fit": 0.33292,
-        "residual": -0.048656
-      },
-      {
-        "x_hours": 66.0,
-        "observed": 0.201155,
-        "observed_corrected": 0.201155,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.664021,
-        "fit": 0.326963,
-        "residual": -0.125808
-      },
-      {
-        "x_hours": 69.0,
-        "observed": 0.128395,
-        "observed_corrected": 0.128395,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.624621,
-        "fit": 0.321282,
-        "residual": -0.192887
-      },
-      {
-        "x_hours": 72.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.529144,
-        "fit": 0.315854,
-        "residual": -0.315854
-      },
-      {
-        "x_hours": 75.0,
-        "observed": 0.170627,
-        "observed_corrected": 0.170627,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.46979,
-        "fit": 0.310659,
-        "residual": -0.140032
-      },
-      {
-        "x_hours": 78.0,
-        "observed": 0.174235,
-        "observed_corrected": 0.174235,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.45994,
-        "fit": 0.305679,
-        "residual": -0.131444
-      },
-      {
-        "x_hours": 81.0,
-        "observed": 0.050601,
-        "observed_corrected": 0.050601,
-        "observed_raw": 0.043478,
-        "circadian_factor": 0.527908,
-        "fit": 0.3009,
-        "residual": -0.250299
-      },
-      {
-        "x_hours": 84.0,
-        "observed": 0.452649,
-        "observed_corrected": 0.452649,
-        "observed_raw": 0.434783,
-        "circadian_factor": 0.590965,
-        "fit": 0.296306,
-        "residual": 0.156343
-      },
-      {
-        "x_hours": 87.0,
-        "observed": 0.326006,
-        "observed_corrected": 0.326006,
-        "observed_raw": 0.347826,
-        "circadian_factor": 0.655844,
-        "fit": 0.291885,
-        "residual": 0.03412
-      },
-      {
-        "x_hours": 90.0,
-        "observed": 0.200452,
-        "observed_corrected": 0.200452,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.666345,
-        "fit": 0.287626,
-        "residual": -0.087175
-      },
-      {
-        "x_hours": 93.0,
-        "observed": 0.387907,
-        "observed_corrected": 0.387907,
-        "observed_raw": 0.391304,
-        "circadian_factor": 0.620547,
-        "fit": 0.283519,
-        "residual": 0.104388
-      }
-    ],
-    "sticky_stories": [
-      {
-        "id": "9a6cc72d5dddcb4e60",
-        "title": "I covered myself in sleep trackers to find the very best",
-        "url": "https://www.theguardian.com/thefilter-us/2026/nov/22/best-sleep-trackers",
-        "source": "The Guardian Technology",
-        "published_at": "2026-11-22T19:00:35+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 95.367,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "0dc1c5253f691bb19a",
-        "title": "Inflation, Best Buy, Zoom, Dell, Deere, and More to Watch This Week - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTdWRU9rX0ozSUVDYjdQX0hKMV9Ua25LOTN3Q2tpTWpvNlQwSDZQMTQ3ZjZ1cmgxMWdTSU9CTWRUWHd0Wk1qbDJ4Y20yY3NIN3JTRW5PX1ZUejRsZmVwSDVGcS1pTFFnM0ZuRzdveW1BOHBrVmhHS2xpTjRIY1JrR29ucFJYd2FBZVdR?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T19:00:00+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 95.357,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "e082735fd2518cf82f",
-        "title": "COP31 Talks Collapse in Turkey in a Clash Over Fossil Fuels",
-        "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
-        "source": "NYTimes Home",
-        "published_at": "2026-11-22T18:20:39+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 94.701,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "15ddc4414898397022",
-        "title": "COP31 Talks Collapse in Turkey in a Clash Over Fossil Fuels",
-        "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
-        "source": "NYTimes World",
-        "published_at": "2026-11-22T18:20:39+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 94.701,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "09a7421d156a900215",
-        "title": "COP31 Talks Collapse in Turkey in a Clash Over Fossil Fuels",
-        "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
-        "source": "NYTimes Science",
-        "published_at": "2026-11-22T18:20:39+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 94.701,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "937e4813aa36df6c0f",
-        "title": "Sponsored Commentary: Immigrant talent powers the American economy - Ohio Capital Journal",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9XYXNuSEEyTmdDZWRyeHhBSF9XcnpROVkzMFo4cks4NlFPN0Mxem9ydEpHc0xKcHl5LTFKZ2poWjN3UXZJTEloY1NUbWtIdE5sUUwyU240NF96enNJZnFXbkxSMDRoOFU5TVRGWHdZSFVGemNhS2ZBOElpcWVzbHFod3JGekRqYWpSTmo1N1U?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T17:50:25+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 94.198,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "b25a0737fe481c065a",
-        "title": "5 Investments That Have Been Beating Inflation - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmE4c0NBa2pKdll5c0htcW9OVDh3S1pHc2RuYThESTQtVFpEMHFrRlRZWEJfZDQ5bExkWW9WSXVVeFBRZWU3N3Z1ZmtUZ0xmOEpjRGRxWjEwY0lDVHFXN0dyTENMLU9KbXE3VE81VGhSNENQdG1oUVR5N3A5WnhCSFZ4ZS1GeFFwZkJWUURVcWZ1cjhubkhxNjJrLUxxbW9VU1lN?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T17:00:41+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 93.369,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "2621a1b87227d2292c",
-        "title": "US Consumers Are Holding Up Against Inflation Going Into Holiday Season - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzdHalZYY2s3bHVEeENKX0g4T0M4WWxHV3lacDRlejl2b2E5VWNPd1AxbXhaaUVyNXBFLWlYZFlKTk93R3QzeFdVazI3ajljUFVLYnFpb1VVQmNrVlNvYTIyajhxM1JBbjYxTkhJMkhObEJGSVdRdmZDVzItblZFd1A4NHZaWTZiZWdFVVc4REI2RGF5UjlGWndXeDFha2k0MWdqRkE4X1ozQ1h5N0ZxZmVVTVFldC1VRi1keUdBQQ?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T16:46:04+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 93.125,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "1e66c4254badb07014",
-        "title": "Inflation, economic growth and the mood of US consumers in focus this week - Northeast Mississippi Daily Journal",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQld2dVU5NHhVT1MyVHB6Vnpjb1AySjZpbTdZWWR1ZlFSTHdYM2JNNk1ZMzB3ZmxfbDN6MEhVeHVXRnhIVWJwczYydVkxSnpWSDVzVDJSdXktSWRrM3liWDQyRENreUd2dmJnLVFFVnI3VWQwekNSd3V0MUpCUHJGeGJ4RHVqaGM2S3d1Nk1aUldvQktKNEpidml0M3BDY3VtdHBnWEx3ckVUSG5Xa0pjYUVhWHA3Q0JhbHZmN0VNS293TGFLbVlIT3RNZ1BXYjdoaklhREZ5TFNrRWc3SEE0Y1V5VElyYVNRaHdCOV96eFYyUHg2?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T16:42:00+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 93.057,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "346a52d8c333167415",
-        "title": "Bessent Warns Fed Risks Overtightening as US Markets Swoon - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXh5Rm5oX0xZaXpqczkwRTFfM2gzWGFGQzNsOWZlVVFuOTU1dHgwN1YwektGRmFBOW5LWUltcUE2Q0d2YThXTFQtSHctaFZmcUFWWTRsX0dMaWpKRUtnd2cyUFViMGt6b2N1RGJRMmdmUjF4aUlJR1J2dDF5c2lTZXd4dlFyVG5IQ2hFR2VyTG8zTWZvQ09Oc25Cd2x1Q2pFMFQtOW9FMjV4RnR1Vmc?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T16:08:20+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 92.496,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "4d72396aa8b967ac22",
-        "title": "Inflation, economic growth and the mood of US consumers in focus this week - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPelR4N1Vnc2xfWmprOTJBTXZybTBicVNnaFcyUTFuNFhvYlpHUDR4WEx4Q0hhU1NscGtfakx6RE5qNi1MQkFSQ3ozalYwTDl4OV9NM2V1OEFhWTM5QzZrRWJIdDVvYVFfd00yZVVoa0g1M0N1Ylo4OWI4OHpzb2JWOWRZUEczWWNvOExxVndWUUJsd2ptZm9tYlhfZUZfZw?oc=5",
-        "source": "Google News Markets",
-        "published_at": "2026-11-22T16:08:00+00:00",
-        "stickiness_score": 41,
-        "residual_contribution": 0.104388,
-        "expected_s2": 0.283519,
-        "observed_corrected": 0.387907,
-        "age_after_peak_hours": 92.491,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      }
-    ],
-    "max_stickiness": 41
-  },
-  {
-    "cycle_id": "d9d6cc790a4c2592c3",
-    "topic": "politics",
-    "topic_label": "Politics / Elections",
-    "started_at": "2026-11-19T19:38:33.676051+00:00",
-    "peaked_at": "2026-11-19T19:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 509,
-    "phase": "Cooling",
-    "verdict": "S2 likely",
-    "residual_dust": 0.15845150761352825,
-    "circadian_bias": 0.059097,
-    "peak_bin_index": 32,
-    "tail_bins": 24,
-    "fit": {
-      "tau_hours": 4,
-      "beta": 0.1,
-      "half_life_hours": 0.10240345315825243,
-      "log_r2": 0.11963184100896795,
-      "delta_aic_vs_exp": 18.95424446455018,
-      "coherence_left_hours": 0.0,
-      "residual_dust": 0.15845150761352825,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.618693,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.343562,
-        "observed_corrected": 0.343562,
-        "observed_raw": 0.307692,
-        "circadian_factor": 0.553587,
-        "fit": 0.378461,
-        "residual": -0.0349
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.310685,
-        "observed_corrected": 0.310685,
-        "observed_raw": 0.269231,
-        "circadian_factor": 0.535319,
-        "fit": 0.352967,
-        "residual": -0.042282
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.166452,
-        "observed_corrected": 0.166452,
-        "observed_raw": 0.153846,
-        "circadian_factor": 0.571175,
-        "fit": 0.33808,
-        "residual": -0.171628
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.210594,
-        "observed_corrected": 0.210594,
-        "observed_raw": 0.230769,
-        "circadian_factor": 0.677805,
-        "fit": 0.327547,
-        "residual": -0.116953
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.192707,
-        "observed_corrected": 0.192707,
-        "observed_raw": 0.230769,
-        "circadian_factor": 0.740068,
-        "fit": 0.319401,
-        "residual": -0.126694
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.337687,
-        "observed_corrected": 0.337687,
-        "observed_raw": 0.423077,
-        "circadian_factor": 0.773967,
-        "fit": 0.312763,
-        "residual": 0.024923
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.700467,
-        "observed_corrected": 0.700467,
-        "observed_raw": 0.807692,
-        "circadian_factor": 0.713391,
-        "fit": 0.307167,
-        "residual": 0.3933
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.760266,
-        "observed_corrected": 0.760266,
-        "observed_raw": 0.769231,
-        "circadian_factor": 0.625738,
-        "fit": 0.302331,
-        "residual": 0.457935
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.395475,
-        "observed_corrected": 0.395475,
-        "observed_raw": 0.307692,
-        "circadian_factor": 0.482402,
-        "fit": 0.298077,
-        "residual": 0.097398
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.206315,
-        "observed_corrected": 0.206315,
-        "observed_raw": 0.153846,
-        "circadian_factor": 0.46063,
-        "fit": 0.29428,
-        "residual": -0.087965
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.097879,
-        "observed_corrected": 0.097879,
-        "observed_raw": 0.076923,
-        "circadian_factor": 0.485461,
-        "fit": 0.290853,
-        "residual": -0.192973
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.246766,
-        "observed_corrected": 0.246766,
-        "observed_raw": 0.230769,
-        "circadian_factor": 0.578252,
-        "fit": 0.287731,
-        "residual": -0.040964
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.186545,
-        "observed_corrected": 0.186545,
-        "observed_raw": 0.192308,
-        "circadian_factor": 0.637062,
-        "fit": 0.284864,
-        "residual": -0.098319
-      },
-      {
-        "x_hours": 42.0,
-        "observed": 0.426854,
-        "observed_corrected": 0.426854,
-        "observed_raw": 0.461538,
-        "circadian_factor": 0.667933,
-        "fit": 0.282216,
-        "residual": 0.144638
-      },
-      {
-        "x_hours": 45.0,
-        "observed": 0.311386,
-        "observed_corrected": 0.311386,
-        "observed_raw": 0.307692,
-        "circadian_factor": 0.611121,
-        "fit": 0.279755,
-        "residual": 0.031631
-      },
-      {
-        "x_hours": 48.0,
-        "observed": 0.365716,
-        "observed_corrected": 0.365716,
-        "observed_raw": 0.307692,
-        "circadian_factor": 0.520394,
-        "fit": 0.277457,
-        "residual": 0.088259
-      },
-      {
-        "x_hours": 51.0,
-        "observed": 0.149822,
-        "observed_corrected": 0.149822,
-        "observed_raw": 0.115385,
-        "circadian_factor": 0.476142,
-        "fit": 0.275302,
-        "residual": -0.12548
-      },
-      {
-        "x_hours": 54.0,
-        "observed": 0.051834,
-        "observed_corrected": 0.051834,
-        "observed_raw": 0.038462,
-        "circadian_factor": 0.458353,
-        "fit": 0.273274,
-        "residual": -0.22144
-      },
-      {
-        "x_hours": 57.0,
-        "observed": 0.096112,
-        "observed_corrected": 0.096112,
-        "observed_raw": 0.076923,
-        "circadian_factor": 0.494561,
-        "fit": 0.271359,
-        "residual": -0.175247
-      },
-      {
-        "x_hours": 60.0,
-        "observed": 0.083259,
-        "observed_corrected": 0.083259,
-        "observed_raw": 0.076923,
-        "circadian_factor": 0.570871,
-        "fit": 0.269545,
-        "residual": -0.186286
-      },
-      {
-        "x_hours": 63.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.65031,
-        "fit": 0.267822,
-        "residual": -0.267822
-      },
-      {
-        "x_hours": 66.0,
-        "observed": 0.391744,
-        "observed_corrected": 0.391744,
-        "observed_raw": 0.423077,
-        "circadian_factor": 0.667162,
-        "fit": 0.266182,
-        "residual": 0.125562
-      },
-      {
-        "x_hours": 69.0,
-        "observed": 0.470865,
-        "observed_corrected": 0.470865,
-        "observed_raw": 0.461538,
-        "circadian_factor": 0.606227,
-        "fit": 0.264617,
-        "residual": 0.206248
-      }
-    ],
-    "sticky_stories": [
-      {
-        "id": "3a2dc44bb0f0dbb108",
-        "title": "Aber Kawas becomes first Palestinian in New York state Senate history",
-        "url": "https://www.aljazeera.com/news/2026/11/22/aber-kawas-becomes-first-palestinian-in-new-york-state-senate-history?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published_at": "2026-11-22T19:18:29+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 71.665,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "ba53fbd734df905dd8",
-        "title": "Democrats capture at least 258 House seats in largest sweep since 1992",
-        "url": "https://www.theguardian.com/us-news/2026/nov/22/house-democrats-historic-sweep",
-        "source": "The Guardian World",
-        "published_at": "2026-11-22T19:17:56+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 71.656,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "94b83bb12ff5355361",
-        "title": "Democrats capture at least 258 House seats in largest sweep since 1992",
-        "url": "https://www.theguardian.com/us-news/2026/nov/22/house-democrats-historic-sweep",
-        "source": "The Guardian US",
-        "published_at": "2026-11-22T19:17:56+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 71.656,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "89f1110c4825437fed",
-        "title": "\"A government that 'gets it'\": Canada recommits to federal funding for news",
-        "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news/",
-        "source": "Hacker News Front Page",
-        "published_at": "2026-11-22T19:10:38+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 71.535,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "112e330eaf7c93130b",
-        "title": "Live updates: Clayton calls Trump’s trilateral talks ‘remarkable’; Foxx concedes to Hubbard in North Carolina",
-        "url": "https://thehill.com/homenews/administration/6235588-live-updates-congress-leadership-fight-ramps-up/",
-        "source": "The Hill",
-        "published_at": "2026-11-22T18:53:53+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 71.255,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "c47579dc03d338eb97",
-        "title": "US Army to detonate tonnes of unstable explosives in Iowa despite court order",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrx764gdxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published_at": "2026-11-22T18:29:46+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 70.853,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "55a9193a1a29201b6f",
-        "title": "Hakeem Jeffries willing to cross political aisle to work on Democrats’ agenda",
-        "url": "https://www.theguardian.com/us-news/2026/nov/22/hakeem-jeffries-democrats-agenda",
-        "source": "The Guardian World",
-        "published_at": "2026-11-22T18:25:42+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 70.786,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "9ed6deb50104b7a072",
-        "title": "Hakeem Jeffries willing to cross political aisle to work on Democrats’ agenda",
-        "url": "https://www.theguardian.com/us-news/2026/nov/22/hakeem-jeffries-democrats-agenda",
-        "source": "The Guardian US",
-        "published_at": "2026-11-22T18:25:42+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 70.786,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "1096976a6087b345ab",
-        "title": "Democrats Clinch 258 House Seats, an Election-Year Record This Century",
-        "url": "https://www.nytimes.com/2026/11/22/us/politics/democrats-midterm-house-majority-record.html",
-        "source": "NYTimes Home",
-        "published_at": "2026-11-22T18:23:08+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 70.743,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "980b6bf51ee1682b5a",
-        "title": "Pip review will call for overhaul rather than scrapping benefit for under-25s",
-        "url": "https://www.theguardian.com/society/2026/nov/22/pip-review-overhaul-rather-than-scrapping-benefit-under-25s-timms",
-        "source": "The Guardian World",
-        "published_at": "2026-11-22T17:32:14+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 69.895,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "0ebcdc81ce97cd31f9",
-        "title": "Director of National Intelligence: Putin is ‘not America’s friend in Ukraine’",
-        "url": "https://thehill.com/homenews/administration/6235931-clayton-defends-trump-putin-friendship/",
-        "source": "The Hill",
-        "published_at": "2026-11-22T17:19:23+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 69.68,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "c0a03d0435bd421630",
-        "title": "Republicans are lucky 2026 wasn’t 2028",
-        "url": "https://thehill.com/opinion/campaign/6232755-trump-impact-republican-defeats/",
-        "source": "The Hill",
-        "published_at": "2026-11-22T17:00:00+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 69.357,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "a83a3cf1d9a2854812",
-        "title": "Raskin on potential 2028 run: ‘I’ll do whatever it takes’",
-        "url": "https://thehill.com/homenews/campaign/6235787-raskin-open-2028-presidential-bid/",
-        "source": "The Hill",
-        "published_at": "2026-11-22T16:33:50+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 68.921,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      },
-      {
-        "id": "90e68d229e9bf7b5dc",
-        "title": "Army plans to proceed with lead azide detonation despite indefinite pause",
-        "url": "https://thehill.com/regulation/court-battles/6235838-army-plans-lead-azide-detonation/",
-        "source": "The Hill",
-        "published_at": "2026-11-22T16:01:59+00:00",
-        "stickiness_score": 63,
-        "residual_contribution": 0.206248,
-        "expected_s2": 0.264617,
-        "observed_corrected": 0.470865,
-        "age_after_peak_hours": 68.39,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      }
-    ],
-    "max_stickiness": 63
-  },
-  {
-    "cycle_id": "b8c5ca300045082976",
-    "topic": "space_science",
-    "topic_label": "Space / Science",
-    "started_at": "2026-11-17T16:38:33.676051+00:00",
-    "peaked_at": "2026-11-17T16:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 367,
-    "phase": "Residual dust tail",
-    "verdict": "S2 likely",
-    "residual_dust": 0.15897002083187167,
-    "circadian_bias": 0.058778,
-    "peak_bin_index": 15,
-    "tail_bins": 41,
-    "fit": {
-      "tau_hours": 24,
-      "beta": 0.22,
-      "half_life_hours": 4.5361834535965375,
-      "log_r2": 0.15908374325679808,
-      "delta_aic_vs_exp": 22.07615773748391,
-      "coherence_left_hours": 0.0,
-      "residual_dust": 0.15897002083187167,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.71201,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.456277,
-        "observed_corrected": 0.456277,
-        "observed_raw": 0.391304,
-        "circadian_factor": 0.61047,
-        "fit": 0.531061,
-        "residual": -0.074784
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.276695,
-        "observed_corrected": 0.276695,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.558787,
-        "fit": 0.478483,
-        "residual": -0.201788
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.229648,
-        "observed_corrected": 0.229648,
-        "observed_raw": 0.173913,
-        "circadian_factor": 0.538345,
-        "fit": 0.446681,
-        "residual": -0.217033
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.268582,
-        "observed_corrected": 0.268582,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.575689,
-        "fit": 0.42377,
-        "residual": -0.155187
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.371075,
-        "observed_corrected": 0.371075,
-        "observed_raw": 0.347826,
-        "circadian_factor": 0.667655,
-        "fit": 0.405853,
-        "residual": -0.034778
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.582378,
-        "observed_corrected": 0.582378,
-        "observed_raw": 0.608696,
-        "circadian_factor": 0.743346,
-        "fit": 0.391147,
-        "residual": 0.19123
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.440031,
-        "observed_corrected": 0.440031,
-        "observed_raw": 0.478261,
-        "circadian_factor": 0.772585,
-        "fit": 0.378685,
-        "residual": 0.061346
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.829134,
-        "observed_corrected": 0.829134,
-        "observed_raw": 0.826087,
-        "circadian_factor": 0.709375,
-        "fit": 0.367879,
-        "residual": 0.461255
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.857936,
-        "observed_corrected": 0.857936,
-        "observed_raw": 0.73913,
-        "circadian_factor": 0.613555,
-        "fit": 0.358348,
-        "residual": 0.499588
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.281023,
-        "observed_corrected": 0.281023,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.55011,
-        "fit": 0.349827,
-        "residual": -0.068804
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.115694,
-        "observed_corrected": 0.115694,
-        "observed_raw": 0.086957,
-        "circadian_factor": 0.534234,
-        "fit": 0.342127,
-        "residual": -0.226433
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.218731,
-        "observed_corrected": 0.218731,
-        "observed_raw": 0.173913,
-        "circadian_factor": 0.565151,
-        "fit": 0.335108,
-        "residual": -0.116377
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.139974,
-        "observed_corrected": 0.139974,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.663838,
-        "fit": 0.328662,
-        "residual": -0.188689
-      },
-      {
-        "x_hours": 42.0,
-        "observed": 0.122662,
-        "observed_corrected": 0.122662,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.755844,
-        "fit": 0.322706,
-        "residual": -0.200043
-      },
-      {
-        "x_hours": 45.0,
-        "observed": 0.637184,
-        "observed_corrected": 0.637184,
-        "observed_raw": 0.695652,
-        "circadian_factor": 0.776062,
-        "fit": 0.317171,
-        "residual": 0.320013
-      },
-      {
-        "x_hours": 48.0,
-        "observed": 0.572336,
-        "observed_corrected": 0.572336,
-        "observed_raw": 0.565217,
-        "circadian_factor": 0.702975,
-        "fit": 0.312006,
-        "residual": 0.26033
-      },
-      {
-        "x_hours": 51.0,
-        "observed": 0.347807,
-        "observed_corrected": 0.347807,
-        "observed_raw": 0.304348,
-        "circadian_factor": 0.622543,
-        "fit": 0.307164,
-        "residual": 0.040643
-      },
-      {
-        "x_hours": 54.0,
-        "observed": 0.338325,
-        "observed_corrected": 0.338325,
-        "observed_raw": 0.26087,
-        "circadian_factor": 0.548347,
-        "fit": 0.30261,
-        "residual": 0.035714
-      },
-      {
-        "x_hours": 57.0,
-        "observed": 0.057746,
-        "observed_corrected": 0.057746,
-        "observed_raw": 0.043478,
-        "circadian_factor": 0.535166,
-        "fit": 0.298313,
-        "residual": -0.240567
-      },
-      {
-        "x_hours": 60.0,
-        "observed": 0.371908,
-        "observed_corrected": 0.371908,
-        "observed_raw": 0.304348,
-        "circadian_factor": 0.582262,
-        "fit": 0.294246,
-        "residual": 0.077662
-      },
-      {
-        "x_hours": 63.0,
-        "observed": 0.270563,
-        "observed_corrected": 0.270563,
-        "observed_raw": 0.26087,
-        "circadian_factor": 0.687393,
-        "fit": 0.290387,
-        "residual": -0.019824
-      },
-      {
-        "x_hours": 66.0,
-        "observed": 0.406511,
-        "observed_corrected": 0.406511,
-        "observed_raw": 0.434783,
-        "circadian_factor": 0.760589,
-        "fit": 0.286717,
-        "residual": 0.119795
-      },
-      {
-        "x_hours": 69.0,
-        "observed": 0.282009,
-        "observed_corrected": 0.282009,
-        "observed_raw": 0.304348,
-        "circadian_factor": 0.767143,
-        "fit": 0.283218,
-        "residual": -0.001209
-      },
-      {
-        "x_hours": 72.0,
-        "observed": 0.471351,
-        "observed_corrected": 0.471351,
-        "observed_raw": 0.478261,
-        "circadian_factor": 0.722098,
-        "fit": 0.279877,
-        "residual": 0.191474
-      },
-      {
-        "x_hours": 75.0,
-        "observed": 0.700838,
-        "observed_corrected": 0.700838,
-        "observed_raw": 0.608696,
-        "circadian_factor": 0.618506,
-        "fit": 0.27668,
-        "residual": 0.424158
-      },
-      {
-        "x_hours": 78.0,
-        "observed": 0.176623,
-        "observed_corrected": 0.176623,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.528447,
-        "fit": 0.273616,
-        "residual": -0.096993
-      },
-      {
-        "x_hours": 81.0,
-        "observed": 0.404488,
-        "observed_corrected": 0.404488,
-        "observed_raw": 0.26087,
-        "circadian_factor": 0.458417,
-        "fit": 0.270676,
-        "residual": 0.133812
-      },
-      {
-        "x_hours": 84.0,
-        "observed": 0.188325,
-        "observed_corrected": 0.188325,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.492427,
-        "fit": 0.267849,
-        "residual": -0.079524
-      },
-      {
-        "x_hours": 87.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.577552,
-        "fit": 0.265129,
-        "residual": -0.265129
-      },
-      {
-        "x_hours": 90.0,
-        "observed": 0.282207,
-        "observed_corrected": 0.282207,
-        "observed_raw": 0.26087,
-        "circadian_factor": 0.657136,
-        "fit": 0.262507,
-        "residual": 0.0197
-      },
-      {
-        "x_hours": 93.0,
-        "observed": 0.23072,
-        "observed_corrected": 0.23072,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.669729,
-        "fit": 0.259977,
-        "residual": -0.029257
-      },
-      {
-        "x_hours": 96.0,
-        "observed": 0.102165,
-        "observed_corrected": 0.102165,
-        "observed_raw": 0.086957,
-        "circadian_factor": 0.605593,
-        "fit": 0.257534,
-        "residual": -0.155369
-      },
-      {
-        "x_hours": 99.0,
-        "observed": 0.120547,
-        "observed_corrected": 0.120547,
-        "observed_raw": 0.086957,
-        "circadian_factor": 0.51289,
-        "fit": 0.255172,
-        "residual": -0.134625
-      },
-      {
-        "x_hours": 102.0,
-        "observed": 0.13388,
-        "observed_corrected": 0.13388,
-        "observed_raw": 0.086957,
-        "circadian_factor": 0.461665,
-        "fit": 0.252885,
-        "residual": -0.119005
-      },
-      {
-        "x_hours": 105.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.461117,
-        "fit": 0.250671,
-        "residual": -0.250671
-      },
-      {
-        "x_hours": 108.0,
-        "observed": 0.187631,
-        "observed_corrected": 0.187631,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.494348,
-        "fit": 0.248524,
-        "residual": -0.060893
-      },
-      {
-        "x_hours": 111.0,
-        "observed": 0.10779,
-        "observed_corrected": 0.10779,
-        "observed_raw": 0.086957,
-        "circadian_factor": 0.574698,
-        "fit": 0.246441,
-        "residual": -0.138651
-      },
-      {
-        "x_hours": 114.0,
-        "observed": 0.240804,
-        "observed_corrected": 0.240804,
-        "observed_raw": 0.217391,
-        "circadian_factor": 0.642062,
-        "fit": 0.244418,
-        "residual": -0.003614
-      },
-      {
-        "x_hours": 117.0,
-        "observed": 0.138723,
-        "observed_corrected": 0.138723,
-        "observed_raw": 0.130435,
-        "circadian_factor": 0.668328,
-        "fit": 0.242452,
-        "residual": -0.103729
-      },
-      {
-        "x_hours": 120.0,
-        "observed": 0.052896,
-        "observed_corrected": 0.052896,
-        "observed_raw": 0.043478,
-        "circadian_factor": 0.584235,
-        "fit": 0.240541,
-        "residual": -0.187645
-      }
-    ],
-    "sticky_stories": [
-      {
-        "id": "605cfe2e36949880e8",
-        "title": "65 Years of Human Spaceflight at NASA Johnson",
-        "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-        "source": "NASA Breaking News",
-        "published_at": "2026-11-22T19:13:25+00:00",
-        "stickiness_score": 0,
-        "residual_contribution": 0.0,
-        "expected_s2": 0.240541,
-        "observed_corrected": 0.052896,
-        "age_after_peak_hours": 122.581,
-        "post_lambda_q": true,
-        "role": "decays with baseline"
-      }
-    ],
-    "max_stickiness": 0
-  },
-  {
-    "cycle_id": "f347b29a0270c90889",
-    "topic": "energy",
-    "topic_label": "Energy",
-    "started_at": "2026-11-17T22:38:33.676051+00:00",
-    "peaked_at": "2026-11-17T22:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 137,
-    "phase": "Cooling",
-    "verdict": "S2 likely",
-    "residual_dust": 0.31308288576741145,
-    "circadian_bias": 0.069472,
-    "peak_bin_index": 17,
-    "tail_bins": 39,
-    "fit": {
-      "tau_hours": 156,
-      "beta": 0.18,
-      "half_life_hours": 20.36205490507033,
-      "log_r2": 0.028122185265335276,
-      "delta_aic_vs_exp": 14.223530429167184,
-      "coherence_left_hours": 42,
-      "residual_dust": 0.31308288576741145,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 0.75,
-        "circadian_factor": 0.551743,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.340599,
-        "observed_corrected": 0.340599,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.53988,
-        "fit": 0.611988,
-        "residual": -0.271389
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.588941,
-        "fit": 0.57333,
-        "residual": -0.57333
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.394012,
-        "observed_corrected": 0.394012,
-        "observed_raw": 0.375,
-        "circadian_factor": 0.700276,
-        "fit": 0.549683,
-        "residual": -0.155671
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.733162,
-        "observed_corrected": 0.733162,
-        "observed_raw": 0.75,
-        "circadian_factor": 0.752855,
-        "fit": 0.532476,
-        "residual": 0.200686
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.592698,
-        "observed_corrected": 0.592698,
-        "observed_raw": 0.625,
-        "circadian_factor": 0.775658,
-        "fit": 0.518899,
-        "residual": 0.073799
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.630369,
-        "observed_corrected": 0.630369,
-        "observed_raw": 0.625,
-        "circadian_factor": 0.729809,
-        "fit": 0.507665,
-        "residual": 0.122703
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.286863,
-        "observed_corrected": 0.286863,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.641305,
-        "fit": 0.498074,
-        "residual": -0.211211
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.166704,
-        "observed_corrected": 0.166704,
-        "observed_raw": 0.125,
-        "circadian_factor": 0.551521,
-        "fit": 0.4897,
-        "residual": -0.322996
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.16818,
-        "observed_corrected": 0.16818,
-        "observed_raw": 0.125,
-        "circadian_factor": 0.546681,
-        "fit": 0.482265,
-        "residual": -0.314085
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.799682,
-        "observed_corrected": 0.799682,
-        "observed_raw": 0.625,
-        "circadian_factor": 0.575708,
-        "fit": 0.475578,
-        "residual": 0.324104
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.26707,
-        "observed_corrected": 0.26707,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.68875,
-        "fit": 0.469501,
-        "residual": -0.202432
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.370565,
-        "observed_corrected": 0.370565,
-        "observed_raw": 0.375,
-        "circadian_factor": 0.744511,
-        "fit": 0.463931,
-        "residual": -0.093367
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.715356,
-        "observed_corrected": 0.715356,
-        "observed_raw": 0.75,
-        "circadian_factor": 0.771199,
-        "fit": 0.458789,
-        "residual": 0.256567
-      },
-      {
-        "x_hours": 42.0,
-        "observed": 0.136695,
-        "observed_corrected": 0.136695,
-        "observed_raw": 0.125,
-        "circadian_factor": 0.672599,
-        "fit": 0.454014,
-        "residual": -0.317319
-      },
-      {
-        "x_hours": 45.0,
-        "observed": 0.753592,
-        "observed_corrected": 0.753592,
-        "observed_raw": 0.625,
-        "circadian_factor": 0.610144,
-        "fit": 0.449556,
-        "residual": 0.304036
-      },
-      {
-        "x_hours": 48.0,
-        "observed": 0.660309,
-        "observed_corrected": 0.660309,
-        "observed_raw": 0.5,
-        "circadian_factor": 0.557145,
-        "fit": 0.445376,
-        "residual": 0.214933
-      },
-      {
-        "x_hours": 51.0,
-        "observed": 0.501505,
-        "observed_corrected": 0.501505,
-        "observed_raw": 0.375,
-        "circadian_factor": 0.550166,
-        "fit": 0.441441,
-        "residual": 0.060064
-      },
-      {
-        "x_hours": 54.0,
-        "observed": 0.317791,
-        "observed_corrected": 0.317791,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.578625,
-        "fit": 0.437723,
-        "residual": -0.119933
-      },
-      {
-        "x_hours": 57.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.671572,
-        "fit": 0.434201,
-        "residual": -0.434201
-      },
-      {
-        "x_hours": 60.0,
-        "observed": 0.365796,
-        "observed_corrected": 0.365796,
-        "observed_raw": 0.375,
-        "circadian_factor": 0.754476,
-        "fit": 0.430854,
-        "residual": -0.065058
-      },
-      {
-        "x_hours": 63.0,
-        "observed": 0.951434,
-        "observed_corrected": 0.951434,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.773117,
-        "fit": 0.427666,
-        "residual": 0.523768
-      },
-      {
-        "x_hours": 66.0,
-        "observed": 0.51099,
-        "observed_corrected": 0.51099,
-        "observed_raw": 0.5,
-        "circadian_factor": 0.720123,
-        "fit": 0.424622,
-        "residual": 0.086368
-      },
-      {
-        "x_hours": 69.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.615284,
-        "fit": 0.42171,
-        "residual": -0.42171
-      },
-      {
-        "x_hours": 72.0,
-        "observed": 0.949792,
-        "observed_corrected": 0.949792,
-        "observed_raw": 0.625,
-        "circadian_factor": 0.48714,
-        "fit": 0.41892,
-        "residual": 0.530873
-      },
-      {
-        "x_hours": 75.0,
-        "observed": 0.392498,
-        "observed_corrected": 0.392498,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.46867,
-        "fit": 0.41624,
-        "residual": -0.023742
-      },
-      {
-        "x_hours": 78.0,
-        "observed": 0.726848,
-        "observed_corrected": 0.726848,
-        "observed_raw": 0.5,
-        "circadian_factor": 0.506587,
-        "fit": 0.413663,
-        "residual": 0.313185
-      },
-      {
-        "x_hours": 81.0,
-        "observed": 0.159863,
-        "observed_corrected": 0.159863,
-        "observed_raw": 0.125,
-        "circadian_factor": 0.575121,
-        "fit": 0.411182,
-        "residual": -0.251318
-      },
-      {
-        "x_hours": 84.0,
-        "observed": 0.98637,
-        "observed_corrected": 0.98637,
-        "observed_raw": 0.875,
-        "circadian_factor": 0.652694,
-        "fit": 0.408789,
-        "residual": 0.577581
-      },
-      {
-        "x_hours": 87.0,
-        "observed": 0.27606,
-        "observed_corrected": 0.27606,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.666094,
-        "fit": 0.406478,
-        "residual": -0.130419
-      },
-      {
-        "x_hours": 90.0,
-        "observed": 0.155566,
-        "observed_corrected": 0.155566,
-        "observed_raw": 0.125,
-        "circadian_factor": 0.591008,
-        "fit": 0.404245,
-        "residual": -0.248678
-      },
-      {
-        "x_hours": 93.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.529144,
-        "fit": 0.402083,
-        "residual": -0.402083
-      },
-      {
-        "x_hours": 96.0,
-        "observed": 0.592019,
-        "observed_corrected": 0.592019,
-        "observed_raw": 0.375,
-        "circadian_factor": 0.465912,
-        "fit": 0.399989,
-        "residual": 0.19203
-      },
-      {
-        "x_hours": 99.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.461117,
-        "fit": 0.397958,
-        "residual": -0.397958
-      },
-      {
-        "x_hours": 102.0,
-        "observed": 0.357759,
-        "observed_corrected": 0.357759,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.514191,
-        "fit": 0.395988,
-        "residual": -0.038228
-      },
-      {
-        "x_hours": 105.0,
-        "observed": 0.478399,
-        "observed_corrected": 0.478399,
-        "observed_raw": 0.375,
-        "circadian_factor": 0.57657,
-        "fit": 0.394073,
-        "residual": 0.084325
-      },
-      {
-        "x_hours": 108.0,
-        "observed": 0.141831,
-        "observed_corrected": 0.141831,
-        "observed_raw": 0.125,
-        "circadian_factor": 0.648242,
-        "fit": 0.392212,
-        "residual": -0.250381
-      },
-      {
-        "x_hours": 111.0,
-        "observed": 0.276132,
-        "observed_corrected": 0.276132,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.66595,
-        "fit": 0.390401,
-        "residual": -0.11427
-      },
-      {
-        "x_hours": 114.0,
-        "observed": 0.285193,
-        "observed_corrected": 0.285193,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.644761,
-        "fit": 0.388638,
-        "residual": -0.103445
-      }
-    ],
-    "sticky_stories": [
-      {
-        "id": "fb75fd819701f53950",
-        "title": "Trump hates wind power. A bill he supports may help it get built",
-        "url": "https://thehill.com/policy/energy-environment/6234642-trump-wind-power-permitting-reform/",
-        "source": "The Hill",
-        "published_at": "2026-11-22T17:00:00+00:00",
-        "stickiness_score": 0,
-        "residual_contribution": 0.0,
-        "expected_s2": 0.388638,
-        "observed_corrected": 0.285193,
-        "age_after_peak_hours": 114.357,
-        "post_lambda_q": false,
-        "role": "decays with baseline"
-      },
-      {
-        "id": "ea733f38a6422439b7",
-        "title": "Trump hates wind power. A bill he supports may help it get built - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0xmZ2plMGpjYVhwT0kxS21UNnpiMkNXMmZNY3otZzFheHNDNmlFMnlQTU1iWUJEa2ZvWUNoc0xOd2hwQWtTQ0s1NzlyVHFCRzJxWDlNQ1FfZEhGZ2thOTBwRVctb19nOUJFc1BCSTlEX29zRVpoeEExejFqTVJnZnJXOU5sOFRSOWlwUDZOXzVtRkHSAZgBQVVfeXFMT0YtamY5MXVnUmlnOVVqZjI0R25xOXIyQXRMRGM0UGdjeEI3QXQycUJfc0lrRldib1RIQ0RDbWVwczFvb0pydWJEZElZRHozSlk5d3BybjZjc2hvQWx0blBmcFVyWWVjbHhoLUhtRnBQb3g2MkRNNWhmcEJLSEEwN05FVDFWM1VEMVd1Rk5falAyaVlldHg1M3U?oc=5",
-        "source": "Google News Geopolitics",
-        "published_at": "2026-11-22T17:00:00+00:00",
-        "stickiness_score": 0,
-        "residual_contribution": 0.0,
-        "expected_s2": 0.388638,
-        "observed_corrected": 0.285193,
-        "age_after_peak_hours": 114.357,
-        "post_lambda_q": false,
-        "role": "decays with baseline"
-      },
-      {
-        "id": "983eb83380d5954d81",
-        "title": "California prepares for flooding, rain and wind as Thanksgiving approaches - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnd2bkdQRzJ0WTFVcENtU2lrOXJMTnVDUlIwMXBDVlpfOVl1ZlplZkpteEU0RHBvRWoyMG1IblE3M0wwRG5MMjBURnItbGlQd25ibG1WcHJ5d3ZiWnRRNFZ6ZzR6S2s1LWdyeEJiV25pRlFaUTBENXE5MWR1MU1Fc0pGN0FHU0JQazV2dk9rVEN0cFNfNTFMcDZkbmgyNWdDb0tnV1RycmZ1aWVpX2o4?oc=5",
-        "source": "Google News Climate",
-        "published_at": "2026-11-22T16:02:00+00:00",
-        "stickiness_score": 0,
-        "residual_contribution": 0.0,
-        "expected_s2": 0.388638,
-        "observed_corrected": 0.285193,
-        "age_after_peak_hours": 113.391,
-        "post_lambda_q": false,
-        "role": "decays with baseline"
-      }
-    ],
-    "max_stickiness": 0
-  },
-  {
-    "cycle_id": "403e114969a9b6676a",
-    "topic": "cybersecurity",
-    "topic_label": "Cybersecurity",
-    "started_at": "2026-11-17T19:38:33.676051+00:00",
-    "peaked_at": "2026-11-17T19:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 123,
-    "phase": "Residual dust tail",
-    "verdict": "S2 likely",
-    "residual_dust": 0.22456308339974315,
-    "circadian_bias": 0.057171,
-    "peak_bin_index": 16,
-    "tail_bins": 40,
-    "fit": {
-      "tau_hours": 90,
-      "beta": 0.18,
-      "half_life_hours": 11.747339368309806,
-      "log_r2": 0.11127226762142106,
-      "delta_aic_vs_exp": 12.8614992781675,
-      "coherence_left_hours": 0.0,
-      "residual_dust": 0.22456308339974315,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.617447,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.473695,
-        "observed_corrected": 0.473695,
-        "observed_raw": 0.428571,
-        "circadian_factor": 0.557662,
-        "fit": 0.581498,
-        "residual": -0.107803
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.320056,
-        "observed_corrected": 0.320056,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.550167,
-        "fit": 0.541078,
-        "residual": -0.221022
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.29131,
-        "observed_corrected": 0.29131,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.604457,
-        "fit": 0.516493,
-        "residual": -0.225183
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.671572,
-        "fit": 0.498672,
-        "residual": -0.498672
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.230711,
-        "observed_corrected": 0.230711,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.763228,
-        "fit": 0.484652,
-        "residual": -0.253941
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.79183,
-        "observed_corrected": 0.79183,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.778325,
-        "fit": 0.473081,
-        "residual": 0.318749
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.254378,
-        "observed_corrected": 0.254378,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.69257,
-        "fit": 0.463222,
-        "residual": -0.208844
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.846104,
-        "observed_corrected": 0.846104,
-        "observed_raw": 0.857143,
-        "circadian_factor": 0.624816,
-        "fit": 0.454631,
-        "residual": 0.391473
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.801558,
-        "observed_corrected": 0.801558,
-        "observed_raw": 0.714286,
-        "circadian_factor": 0.549695,
-        "fit": 0.447017,
-        "residual": 0.354541
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.659239,
-        "observed_corrected": 0.659239,
-        "observed_raw": 0.571429,
-        "circadian_factor": 0.534209,
-        "fit": 0.440179,
-        "residual": 0.21906
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.588941,
-        "fit": 0.433973,
-        "residual": -0.433973
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.671572,
-        "fit": 0.428292,
-        "residual": -0.428292
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.585253,
-        "observed_corrected": 0.585253,
-        "observed_raw": 0.714286,
-        "circadian_factor": 0.752655,
-        "fit": 0.423054,
-        "residual": 0.162199
-      },
-      {
-        "x_hours": 42.0,
-        "observed": 0.341964,
-        "observed_corrected": 0.341964,
-        "observed_raw": 0.428571,
-        "circadian_factor": 0.772473,
-        "fit": 0.418194,
-        "residual": -0.076231
-      },
-      {
-        "x_hours": 45.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.717089,
-        "fit": 0.413663,
-        "residual": -0.413663
-      },
-      {
-        "x_hours": 48.0,
-        "observed": 0.706484,
-        "observed_corrected": 0.706484,
-        "observed_raw": 0.714286,
-        "circadian_factor": 0.624408,
-        "fit": 0.409419,
-        "residual": 0.297065
-      },
-      {
-        "x_hours": 51.0,
-        "observed": 0.648322,
-        "observed_corrected": 0.648322,
-        "observed_raw": 0.571429,
-        "circadian_factor": 0.543287,
-        "fit": 0.405427,
-        "residual": 0.242895
-      },
-      {
-        "x_hours": 54.0,
-        "observed": 0.165447,
-        "observed_corrected": 0.165447,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.532148,
-        "fit": 0.401659,
-        "residual": -0.236212
-      },
-      {
-        "x_hours": 57.0,
-        "observed": 0.454866,
-        "observed_corrected": 0.454866,
-        "observed_raw": 0.428571,
-        "circadian_factor": 0.580984,
-        "fit": 0.398092,
-        "residual": 0.056774
-      },
-      {
-        "x_hours": 60.0,
-        "observed": 0.510822,
-        "observed_corrected": 0.510822,
-        "observed_raw": 0.571429,
-        "circadian_factor": 0.689684,
-        "fit": 0.394705,
-        "residual": 0.116117
-      },
-      {
-        "x_hours": 63.0,
-        "observed": 0.353039,
-        "observed_corrected": 0.353039,
-        "observed_raw": 0.428571,
-        "circadian_factor": 0.748688,
-        "fit": 0.391482,
-        "residual": -0.038443
-      },
-      {
-        "x_hours": 66.0,
-        "observed": 0.226912,
-        "observed_corrected": 0.226912,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.776029,
-        "fit": 0.388407,
-        "residual": -0.161495
-      },
-      {
-        "x_hours": 69.0,
-        "observed": 0.50708,
-        "observed_corrected": 0.50708,
-        "observed_raw": 0.571429,
-        "circadian_factor": 0.694719,
-        "fit": 0.385467,
-        "residual": 0.121613
-      },
-      {
-        "x_hours": 72.0,
-        "observed": 0.57068,
-        "observed_corrected": 0.57068,
-        "observed_raw": 0.571429,
-        "circadian_factor": 0.619208,
-        "fit": 0.382652,
-        "residual": 0.188029
-      },
-      {
-        "x_hours": 75.0,
-        "observed": 0.15763,
-        "observed_corrected": 0.15763,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.558536,
-        "fit": 0.37995,
-        "residual": -0.22232
-      },
-      {
-        "x_hours": 78.0,
-        "observed": 0.191421,
-        "observed_corrected": 0.191421,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.45994,
-        "fit": 0.377354,
-        "residual": -0.185933
-      },
-      {
-        "x_hours": 81.0,
-        "observed": 0.174756,
-        "observed_corrected": 0.174756,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.503802,
-        "fit": 0.374856,
-        "residual": -0.2001
-      },
-      {
-        "x_hours": 84.0,
-        "observed": 0.300153,
-        "observed_corrected": 0.300153,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.588004,
-        "fit": 0.372448,
-        "residual": -0.072295
-      },
-      {
-        "x_hours": 87.0,
-        "observed": 0.132808,
-        "observed_corrected": 0.132808,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.662931,
-        "fit": 0.370124,
-        "residual": -0.237317
-      },
-      {
-        "x_hours": 90.0,
-        "observed": 0.264566,
-        "observed_corrected": 0.264566,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.66558,
-        "fit": 0.367879,
-        "residual": -0.103313
-      },
-      {
-        "x_hours": 93.0,
-        "observed": 0.715334,
-        "observed_corrected": 0.715334,
-        "observed_raw": 0.714286,
-        "circadian_factor": 0.616405,
-        "fit": 0.365708,
-        "residual": 0.349626
-      },
-      {
-        "x_hours": 96.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.529144,
-        "fit": 0.363606,
-        "residual": -0.363606
-      },
-      {
-        "x_hours": 99.0,
-        "observed": 0.367062,
-        "observed_corrected": 0.367062,
-        "observed_raw": 0.285714,
-        "circadian_factor": 0.479831,
-        "fit": 0.361568,
-        "residual": 0.005494
-      },
-      {
-        "x_hours": 102.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.461117,
-        "fit": 0.359592,
-        "residual": -0.359592
-      },
-      {
-        "x_hours": 105.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.50649,
-        "fit": 0.357673,
-        "residual": -0.357673
-      },
-      {
-        "x_hours": 108.0,
-        "observed": 0.147498,
-        "observed_corrected": 0.147498,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.596907,
-        "fit": 0.355809,
-        "residual": -0.208311
-      },
-      {
-        "x_hours": 111.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.65031,
-        "fit": 0.353995,
-        "residual": -0.353995
-      },
-      {
-        "x_hours": 114.0,
-        "observed": 0.393669,
-        "observed_corrected": 0.393669,
-        "observed_raw": 0.428571,
-        "circadian_factor": 0.670937,
-        "fit": 0.352231,
-        "residual": 0.041438
-      },
-      {
-        "x_hours": 117.0,
-        "observed": 0.15305,
-        "observed_corrected": 0.15305,
-        "observed_raw": 0.142857,
-        "circadian_factor": 0.57525,
-        "fit": 0.350513,
-        "residual": -0.197462
-      }
-    ],
-    "sticky_stories": [
-      {
-        "id": "9999251207611cbf81",
-        "title": "On China, is Trump bucking the US national security establishment?",
-        "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/22/on-china-is-trump-bucking-the-us-national-security-establishment?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published_at": "2026-11-22T19:30:00+00:00",
-        "stickiness_score": 0,
-        "residual_contribution": 0.0,
-        "expected_s2": 0.350513,
-        "observed_corrected": 0.15305,
-        "age_after_peak_hours": 119.857,
-        "post_lambda_q": true,
-        "role": "decays with baseline"
-      }
-    ],
-    "max_stickiness": 0
-  },
-  {
-    "cycle_id": "865696934f99e77f4d",
-    "topic": "culture_media",
-    "topic_label": "Culture / Media",
-    "started_at": "2026-11-21T01:38:33.676051+00:00",
-    "peaked_at": "2026-11-21T01:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 96,
-    "phase": "Residual dust tail",
-    "verdict": "S2 likely",
-    "residual_dust": 0.11778156304423396,
-    "circadian_bias": 0.0584,
-    "peak_bin_index": 42,
-    "tail_bins": 14,
-    "fit": {
-      "tau_hours": 4,
-      "beta": 0.3,
-      "half_life_hours": 1.178903331024064,
-      "log_r2": 0.6026008385293292,
-      "delta_aic_vs_exp": 12.123083013780573,
-      "coherence_left_hours": 0.0,
-      "residual_dust": 0.11778156304423396,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.466458,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.240119,
-        "observed_corrected": 0.240119,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.485602,
-        "fit": 0.399591,
-        "residual": -0.159472
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.212971,
-        "observed_corrected": 0.212971,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.547502,
-        "fit": 0.323244,
-        "residual": -0.110273
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.179958,
-        "observed_corrected": 0.179958,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.64794,
-        "fit": 0.279312,
-        "residual": -0.099354
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.175416,
-        "observed_corrected": 0.175416,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.664719,
-        "fit": 0.248978,
-        "residual": -0.073563
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.182292,
-        "observed_corrected": 0.182292,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.639645,
-        "fit": 0.226128,
-        "residual": -0.043837
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.529144,
-        "fit": 0.207997,
-        "residual": -0.207997
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.472706,
-        "fit": 0.193099,
-        "residual": -0.193099
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.461117,
-        "fit": 0.180546,
-        "residual": -0.180546
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.220255,
-        "observed_corrected": 0.220255,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.529396,
-        "fit": 0.169766,
-        "residual": 0.05049
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.199078,
-        "observed_corrected": 0.199078,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.58571,
-        "fit": 0.160368,
-        "residual": 0.03871
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.175361,
-        "observed_corrected": 0.175361,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.664925,
-        "fit": 0.152076,
-        "residual": 0.023285
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.669809,
-        "fit": 0.144687,
-        "residual": -0.144687
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.179267,
-        "observed_corrected": 0.179267,
-        "observed_raw": 0.25,
-        "circadian_factor": 0.650439,
-        "fit": 0.138046,
-        "residual": 0.041221
-      }
-    ],
-    "sticky_stories": [
-      {
-        "id": "0effbf66acbc01ebde",
-        "title": "Sheherazaad’s Khudgarzi is gorgeous, ‘genre-chaotic’ South Asian folk",
-        "url": "https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review",
-        "source": "The Verge",
-        "published_at": "2026-11-22T16:43:32+00:00",
-        "stickiness_score": 27,
-        "residual_contribution": 0.041221,
-        "expected_s2": 0.138046,
-        "observed_corrected": 0.179267,
-        "age_after_peak_hours": 39.083,
-        "post_lambda_q": true,
-        "role": "post-lambda_q survivor"
-      }
-    ],
-    "max_stickiness": 27
-  },
-  {
-    "cycle_id": "0a70213c8c0f56637a",
-    "topic": "quantum",
-    "topic_label": "Quantum tech",
-    "started_at": "2026-11-20T07:38:33.676051+00:00",
-    "peaked_at": "2026-11-20T07:38:33.676051+00:00",
-    "ended_at": "2026-11-22T16:38:33.676051+00:00",
-    "archived_at": "2026-11-22T19:38:33.676051+00:00",
-    "article_count": 12,
-    "phase": "Residual dust tail",
-    "verdict": "tied / mixed",
-    "residual_dust": 0.44087119861905244,
-    "circadian_bias": 0.049754,
-    "peak_bin_index": 36,
-    "tail_bins": 20,
-    "fit": {
-      "tau_hours": 156,
-      "beta": 0.2,
-      "half_life_hours": 24.96042085011404,
-      "log_r2": 0.1438040222850392,
-      "delta_aic_vs_exp": 1.0267366576180148,
-      "coherence_left_hours": 99,
-      "residual_dust": 0.44087119861905244,
-      "beta_grid_min": null,
-      "beta_at_grid_floor": null,
-      "beta_grid_version": null
-    },
-    "series": [
-      {
-        "x_hours": 0.0,
-        "observed": 1.0,
-        "observed_corrected": 1.0,
-        "observed_raw": 1.0,
-        "circadian_factor": 0.695216,
-        "fit": 1.0,
-        "residual": 0.0
-      },
-      {
-        "x_hours": 3.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.756175,
-        "fit": 0.635253,
-        "residual": -0.635253
-      },
-      {
-        "x_hours": 6.0,
-        "observed": 0.300203,
-        "observed_corrected": 0.300203,
-        "observed_raw": 0.333333,
-        "circadian_factor": 0.771835,
-        "fit": 0.593807,
-        "residual": -0.293604
-      },
-      {
-        "x_hours": 9.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.717089,
-        "fit": 0.568231,
-        "residual": -0.568231
-      },
-      {
-        "x_hours": 12.0,
-        "observed": 0.7539,
-        "observed_corrected": 0.7539,
-        "observed_raw": 0.666667,
-        "circadian_factor": 0.615233,
-        "fit": 0.549524,
-        "residual": 0.204376
-      },
-      {
-        "x_hours": 15.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.472706,
-        "fit": 0.534712,
-        "residual": -0.534712
-      },
-      {
-        "x_hours": 18.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.461117,
-        "fit": 0.522424,
-        "residual": -0.522424
-      },
-      {
-        "x_hours": 21.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.50649,
-        "fit": 0.511911,
-        "residual": -0.511911
-      },
-      {
-        "x_hours": 24.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.577552,
-        "fit": 0.502716,
-        "residual": -0.502716
-      },
-      {
-        "x_hours": 27.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.65031,
-        "fit": 0.494543,
-        "residual": -0.494543
-      },
-      {
-        "x_hours": 30.0,
-        "observed": 0.69195,
-        "observed_corrected": 0.69195,
-        "observed_raw": 0.666667,
-        "circadian_factor": 0.669722,
-        "fit": 0.487182,
-        "residual": 0.204767
-      },
-      {
-        "x_hours": 33.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.616696,
-        "fit": 0.480487,
-        "residual": -0.480487
-      },
-      {
-        "x_hours": 36.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.529144,
-        "fit": 0.474344,
-        "residual": -0.474344
-      },
-      {
-        "x_hours": 39.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.472706,
-        "fit": 0.468669,
-        "residual": -0.468669
-      },
-      {
-        "x_hours": 42.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.461117,
-        "fit": 0.463395,
-        "residual": -0.463395
-      },
-      {
-        "x_hours": 45.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.50649,
-        "fit": 0.458469,
-        "residual": -0.458469
-      },
-      {
-        "x_hours": 48.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.577552,
-        "fit": 0.453848,
-        "residual": -0.453848
-      },
-      {
-        "x_hours": 51.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.65031,
-        "fit": 0.449495,
-        "residual": -0.449495
-      },
-      {
-        "x_hours": 54.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.669809,
-        "fit": 0.445382,
-        "residual": -0.445382
-      },
-      {
-        "x_hours": 57.0,
-        "observed": 0.0,
-        "observed_corrected": 0.0,
-        "observed_raw": 0.0,
-        "circadian_factor": 0.616696,
-        "fit": 0.441482,
-        "residual": -0.441482
-      }
-    ],
-    "sticky_stories": [],
     "max_stickiness": 0
   }
 ]
